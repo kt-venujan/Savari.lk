@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-parchment: #f8f7f3;
+  --color-linen: #f0ece2;
+  --color-cream: #ffffff;
+  --color-ink: #171a15;
+  --color-ink-muted: #4b5246;
+  --color-border-warm: #dcd5c5;
+  --color-crimson: #0b4a1e;
+  --color-crimson-dark: #073415;
+  --color-brass: #e5a900;
+  --color-brass-light: #f5c842;
+  --color-emerald-ceylon: #2e7d0e;
+
+  --font-serif: "Inter", "Noto Sans Tamil", "Noto Sans Sinhala", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "Noto Sans Tamil", "Noto Sans Sinhala", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f8f7f3;
+  color: #171a15;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8f7f3;
+  color: #171a15;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Hide scrollbars for horizontal mobile filter/nav bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth continuous live ticker marquee */
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 24s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
