@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { LanguageProvider } from "@/context/LanguageContext";
+import { RacesProvider } from "@/context/RacesContext";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
@@ -41,12 +42,14 @@ export default function RootLayout({
         className="min-h-screen bg-parchment text-ink antialiased selection:bg-crimson/15 selection:text-crimson"
       >
         <LanguageProvider>
-          <div className="min-h-screen flex flex-col bg-parchment text-ink pb-16 md:pb-0">
-            <Navbar />
-            <main className="flex-1">{children}</main>
-            <Footer />
-            <MobileBottomNav />
-          </div>
+          <RacesProvider>
+            <div className="min-h-screen flex flex-col bg-parchment text-ink pb-16 md:pb-0">
+              <Navbar />
+              <main className="flex-1">{children}</main>
+              <Footer />
+              <MobileBottomNav />
+            </div>
+          </RacesProvider>
         </LanguageProvider>
       </body>
     </html>

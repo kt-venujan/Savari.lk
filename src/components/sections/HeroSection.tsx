@@ -16,7 +16,7 @@ export function HeroSection() {
   const t = TRANSLATIONS[lang];
 
   return (
-    <section className="relative border-b border-border-warm bg-ink text-parchment overflow-hidden">
+    <section className="relative border-b border-border-warm bg-ink text-parchment overflow-hidden min-h-[500px] sm:min-h-[560px] lg:min-h-[600px] flex items-center">
       <div className="absolute inset-0">
         <Image
           src="/images/hero-race.jpg"
@@ -28,32 +28,32 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/40" />
       </div>
 
-      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-24 lg:py-28">
+      <div className="relative w-full max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-ink/75 border border-brass/50 text-brass-light text-[11px] sm:text-xs font-semibold tracking-wide mb-5">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-ink/75 border border-brass/50 text-brass-light text-[11px] sm:text-xs font-semibold tracking-wide mb-5 whitespace-nowrap">
             <CartWheelIcon className="w-4 h-4 text-brass shrink-0" />
             <span>{t.hero.badge}</span>
           </div>
 
-          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-cream leading-[1.18] mb-4 sm:mb-6">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-cream leading-[1.18] mb-4 sm:mb-6 min-h-[76px] sm:min-h-[116px] lg:min-h-[140px]">
             {t.hero.title}
           </h1>
 
-          <p className="text-sm sm:text-lg text-parchment/90 leading-relaxed max-w-2xl mb-7 sm:mb-9">
+          <p className="text-sm sm:text-lg text-parchment/90 leading-relaxed max-w-2xl mb-7 sm:mb-9 min-h-[48px] sm:min-h-[58px]">
             {t.hero.subtitle}
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <Link
               href="/races"
-              className="inline-flex items-center justify-center gap-2.5 bg-crimson hover:bg-crimson-dark text-cream font-semibold px-6 py-3.5 rounded-sm border border-crimson-dark transition-colors min-h-[48px] text-sm sm:text-base"
+              className="inline-flex items-center justify-center gap-2.5 bg-crimson hover:bg-crimson-dark text-cream font-semibold px-6 py-3.5 rounded-sm border border-crimson-dark transition-colors min-h-[48px] sm:min-w-[220px] text-sm sm:text-base whitespace-nowrap"
             >
               <TrackFlagIcon className="w-5 h-5 shrink-0" />
               <span>{t.hero.ctaRaces}</span>
             </Link>
             <Link
               href="/exchange"
-              className="inline-flex items-center justify-center gap-2.5 bg-parchment/15 hover:bg-parchment/25 text-cream font-semibold px-6 py-3.5 rounded-sm border border-parchment/35 backdrop-blur-xs transition-colors min-h-[48px] text-sm sm:text-base"
+              className="inline-flex items-center justify-center gap-2.5 bg-parchment/15 hover:bg-parchment/25 text-cream font-semibold px-6 py-3.5 rounded-sm border border-parchment/35 backdrop-blur-xs transition-colors min-h-[48px] sm:min-w-[220px] text-sm sm:text-base whitespace-nowrap"
             >
               <BullHeadIcon className="w-5 h-5 text-brass-light shrink-0" />
               <span>{t.hero.ctaExchange}</span>

@@ -110,17 +110,17 @@ export const TRANSLATIONS: Record<
       waitlistCta: "விற்பனை பதிவு",
     },
     hero: {
-      badge: "வடக்கு மாகாணம் & இலங்கை மாட்டு வண்டி சவாரி",
-      title: "இலங்கையின் பாரம்பரிய மாட்டு வண்டி சவாரி களங்கள் & நேரடி அட்டவணை",
+      badge: "வடக்கு மாகாணம் & இலங்கை சவாரி",
+      title: "இலங்கை பாரம்பரிய மாட்டு வண்டி சவாரி",
       subtitle:
-        "யாழ்ப்பாணம், மன்னார், கிளிநொச்சி, வவுனியா, முல்லைத்தீவு மற்றும் நாடளாவிய ரீதியில் நடைபெறும் பாரம்பரிய மாட்டு வண்டி சவாரி போட்டிகளை உடனுக்குடன் அறிந்து கொள்ளுங்கள். விரைவில் நம்பகமான காளை மாடு வாங்கல்-விற்றல் சேவையும் இணைக்கப்படும்.",
+        "யாழ்ப்பாணம், மன்னார், கிளிநொச்சி மற்றும் நாடளாவிய நேரடி சவாரி அட்டவணை.",
       ctaRaces: "இன்றைய சவாரிகள்",
-      ctaExchange: "காளை விற்பனை (விரைவில்)",
+      ctaExchange: "காளை விற்பனை",
       stats: {
-        tracks: "செயலில் உள்ள களங்கள்",
-        clubs: "பதிவு செய்யப்பட்ட சங்கங்கள்",
-        northern: "வடக்கு மாகாண களங்கள்",
-        phase2: "காளை விற்பனை (அடுத்த கட்டம்)",
+        tracks: "மொத்த களங்கள்",
+        clubs: "சங்கங்கள்",
+        northern: "வடக்கு களங்கள்",
+        phase2: "விற்பனை (விரைவில்)",
       },
     },
     races: {
@@ -202,7 +202,7 @@ export const TRANSLATIONS: Record<
         "உங்கள் கிராமம் அல்லது மாவட்டத்தில் மாட்டு வண்டி சவாரி ஏற்பாடு செய்கிறீர்களா? திகதி, தூரம் மற்றும் சங்க விவரங்களைப் பகிர்ந்து அறிவித்தலில் இணையுங்கள்.",
       registryDesk: "பதிவு மையம்: யாழ்ப்பாணம் · மன்னார் · கிளிநொச்சி · வவுனியா · சிலாபம்",
       copyright: "சவாரி (Savari). இலங்கைக்காக உருவாக்கப்பட்டது.",
-      bottomNote: "பாரம்பரிய மாட்டு வண்டி சவாரி பதிவு · காளை விற்பனை விரைவில்",
+      bottomNote: "பாரம்பரிய மாட்டு வண்டி சவாரி பதிவு",
     },
   },
   si: {
@@ -217,17 +217,17 @@ export const TRANSLATIONS: Record<
       waitlistCta: "විකිණුම් ලැයිස්තුව",
     },
     hero: {
-      badge: "උතුරු පළාත සහ දිවයින පුරා ගොන් කරත්ත සවාරි",
-      title: "ශ්‍රී ලංකාවේ පාරම්පරික ගොන් කරත්ත සවාරි ධාවන පථ සහ සජීවී කාලසටහන්",
+      badge: "උතුරු පළාත සහ ශ්‍රී ලංකා සවාරි",
+      title: "ශ්‍රී ලංකා පාරම්පරික ගොන් කරත්ත සවාරි",
       subtitle:
-        "යාපනය, මන්නාරම, කිලිනොච්චිය, වවුනියාව, හලාවත සහ දිවයින පුරා පැවැත්වෙන පාරම්පරික ගොන් කරත්ත තරඟ සජීවීව බලන්න. විශ්වාසදායී ගොන් මිලදී ගැනීම සහ විකිණීම ඊළඟ අදියරේදී ආරම්භ වේ.",
-      ctaRaces: "වත්මන් තරඟ බලන්න",
-      ctaExchange: "ගොන් විකිණීම (ළඟදීම)",
+        "යාපනය, මන්නාරම, කිලිනොච්චිය සහ දිවයින පුරා සජීවී තරඟ කාලසටහන්.",
+      ctaRaces: "වත්මන් තරඟ",
+      ctaExchange: "ගොන් විකිණීම",
       stats: {
-        tracks: "ක්‍රියාත්මක ධාවන පථ",
-        clubs: "ලියාපදිංචි සංගම්",
-        northern: "උතුරු පළාත් ධාවන පථ",
-        phase2: "ගොන් විකිණීම (ඊළඟ අදියර)",
+        tracks: "මුළු ධාවන පථ",
+        clubs: "සංගම්",
+        northern: "උතුරු ධාවන පථ",
+        phase2: "විකිණීම (ළඟදීම)",
       },
     },
     races: {
@@ -309,7 +309,7 @@ export const TRANSLATIONS: Record<
         "දිස්ත්‍රික් හෝ උත්සව සවාරි තරඟයක් සංවිධානය කරනවාද? දිනය, දුර සහ සංගමයේ විස්තර අප වෙත එවන්න.",
       registryDesk: "ලේඛන අංශය: යාපනය · මන්නාරම · කිලිනොච්චිය · වවුනියාව · හලාවත",
       copyright: "සවාරි (Savari). ශ්‍රී ලංකාව වෙනුවෙන්.",
-      bottomNote: "පාරම්පරික ගොන් කරත්ත සවාරි ලේඛනය · ගොන් විකිණීම ළඟදීම",
+      bottomNote: "පාරම්පරික ගොන් කරත්ත සවාරි ලේඛනය",
     },
   },
   en: {
@@ -324,17 +324,17 @@ export const TRANSLATIONS: Record<
       waitlistCta: "Buy & Sell Waitlist",
     },
     hero: {
-      badge: "Northern Province & Island-Wide Bull Cart Racing",
-      title: "Sri Lanka's Traditional Bull Racing Tracks, Live Schedules & Heritage",
+      badge: "Northern Province & Island-Wide Savari",
+      title: "Sri Lanka Traditional Bull Cart Racing",
       subtitle:
-        "Follow live and upcoming Savari (Thirikkal) races across Jaffna, Mannar, Kilinochchi, Vavuniya, Mullaitivu, and island-wide tracks. Verified bull buying and selling launches in our next upgrade.",
+        "Live race schedules across Jaffna, Mannar, Kilinochchi, and Sri Lanka.",
       ctaRaces: "Today's Races",
-      ctaExchange: "Bull Exchange (Soon)",
+      ctaExchange: "Bull Exchange",
       stats: {
-        tracks: "Active Village Tracks",
-        clubs: "Registered Guilds",
-        northern: "Northern Province Tracks",
-        phase2: "Bull Trading (Phase II)",
+        tracks: "Total Tracks",
+        clubs: "Racing Guilds",
+        northern: "Northern Tracks",
+        phase2: "Exchange (Soon)",
       },
     },
     races: {
@@ -416,7 +416,7 @@ export const TRANSLATIONS: Record<
         "Organizing a district or festival Savari race? Share your track date, distance, and club details to be listed in the gazette.",
       registryDesk: "Registry Desk: Jaffna · Mannar · Kilinochchi · Vavuniya · Chilaw",
       copyright: "Savari (சவாரி). Built for Sri Lanka.",
-      bottomNote: "Traditional Bull Racing Registry · Verified Bull Exchange Coming Soon",
+      bottomNote: "Traditional Bull Racing Registry",
     },
   },
 };

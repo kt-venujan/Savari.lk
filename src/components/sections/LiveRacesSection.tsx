@@ -1,10 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
+import { useRaces } from "@/context/RacesContext";
 import { TRANSLATIONS } from "@/data/translations";
 import {
-  CURRENT_RACES,
   PROVINCE_LABELS,
   STATUS_LABELS,
   ProvinceKey,
@@ -35,17 +36,34 @@ const STATUS_KEYS: Array<"all" | RaceStatusKey> = [
 
 export function LiveRacesSection() {
   const { lang } = useLanguage();
+  const { races } = useRaces();
   const t = TRANSLATIONS[lang];
 
   const [selectedProvince, setSelectedProvince] = useState<"all" | ProvinceKey>("all");
   const [selectedStatus, setSelectedStatus] = useState<"all" | RaceStatusKey>("all");
+  const [searchTerm, setSearchTerm] = useState("");
 
-  const filteredRaces = CURRENT_RACES.filter((race) => {
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("q");
+    if (q !== null) setSearchTerm(q);
+  }, []);
+
+  const normalizedQuery = searchTerm.trim().toLowerCase();
+
+  const filteredRaces = races.filter((race) => {
     const matchesProvince =
       selectedProvince === "all" || race.provinceKey === selectedProvince;
     const matchesStatus =
       selectedStatus === "all" || race.statusKey === selectedStatus;
-    return matchesProvince && matchesStatus;
+    const matchesSearch =
+      !normalizedQuery ||
+      race.titleEn.toLowerCase().includes(normalizedQuery) ||
+      race.titleTa.toLowerCase().includes(normalizedQuery) ||
+      race.titleSi.toLowerCase().includes(normalizedQuery) ||
+      race.district.toLowerCase().includes(normalizedQuery) ||
+      race.trackName.toLowerCase().includes(normalizedQuery);
+    return matchesProvince && matchesStatus && matchesSearch;
   });
 
   return (
@@ -61,6 +79,35 @@ export function LiveRacesSection() {
           <p className="text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
             {t.races.subtitle}
           </p>
+        </div>
+
+        {/* Search by Race Name or Location */}
+        <div className="mb-4">
+          <div className="relative">
+            <svg
+              className="w-4 h-4 text-ink-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              viewBox="0 0 24 24"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" strokeLinecap="round" />
+            </svg>
+            <input
+              type="search"
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              placeholder={
+                lang === "ta"
+                  ? "போட்டி பெயர் அல்லது இடத்தைத் தேடுக..."
+                  : lang === "si"
+                  ? "තරඟය හෝ ස්ථානය සොයන්න..."
+                  : "Search by race name or location (e.g. Jaffna, Mannar)..."
+              }
+              className="w-full bg-cream border border-border-warm rounded-sm pl-10 pr-4 py-3 text-sm text-ink placeholder:text-ink-muted focus:outline-none focus:border-crimson"
+            />
+          </div>
         </div>
 
         <div className="bg-cream border border-border-warm p-3.5 sm:p-5 rounded-sm mb-6 sm:mb-8 space-y-3 lg:space-y-0 lg:flex lg:items-center lg:justify-between lg:gap-4">
@@ -127,10 +174,17 @@ export function LiveRacesSection() {
             {filteredRaces.map((race) => {
               const isLive = race.statusKey === "live";
               const isNorthern = race.provinceKey === "northern";
+              const title =
+                lang === "ta"
+                  ? race.titleTa
+                  : lang === "si"
+                  ? race.titleSi
+                  : race.titleEn;
               return (
-                <article
+                <Link
                   key={race.id}
-                  className={`bg-cream border rounded-sm p-4 sm:p-6 flex flex-col justify-between transition-colors ${
+                  href={`/races/${race.id}`}
+                  className={`group bg-cream border rounded-sm p-4 sm:p-6 flex flex-col justify-between transition-all hover:shadow-sm ${
                     isNorthern
                       ? "border-brass/70 hover:border-crimson"
                       : "border-border-warm hover:border-brass"
@@ -153,29 +207,29 @@ export function LiveRacesSection() {
                         {pickText(STATUS_LABELS[race.statusKey], lang)}
                       </span>
                       <span className="text-xs font-semibold text-ink-muted">
-                        {pickText(race.district, lang)} {t.races.districtSuffix}
+                        {race.district} {t.races.districtSuffix}
                       </span>
                     </div>
 
-                    <h3 className="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
-                      {pickText(race.title, lang)}
+                    <h3 className="font-serif text-lg sm:text-xl font-bold text-ink leading-snug group-hover:text-crimson transition-colors">
+                      {title}
                     </h3>
 
                     <div className="mt-3.5 space-y-2 text-xs sm:text-sm text-ink-muted">
                       <div className="flex items-start gap-2">
                         <MapPinLankaIcon className="w-4 h-4 text-brass shrink-0 mt-0.5" />
-                        <span>{pickText(race.trackName, lang)}</span>
+                        <span>{race.trackName}</span>
                       </div>
                       <div className="flex items-center gap-2">
                         <CalendarScrollIcon className="w-4 h-4 text-brass shrink-0" />
                         <span>
-                          {pickText(race.dateLabel, lang)} · {race.timeLabel}
+                          {race.dateLabel} · {race.timeLabel}
                         </span>
                       </div>
                       <div className="flex items-start gap-2">
                         <CartWheelIcon className="w-4 h-4 text-brass shrink-0 mt-0.5" />
                         <span>
-                          {pickText(race.distance, lang)} · {pickText(race.raceClass, lang)}
+                          {race.distance} · {race.raceClass}
                         </span>
                       </div>
                     </div>
@@ -187,19 +241,23 @@ export function LiveRacesSection() {
                         {t.races.organizer}
                       </span>
                       <span className="font-semibold text-ink block truncate">
-                        {pickText(race.organizer, lang)}
+                        {race.organizer}
                       </span>
                     </div>
                     <div className="text-right shrink-0">
-                      <span className="block text-[11px] text-ink-muted">
-                        {t.races.registered}
+                      <span className="block font-bold text-crimson group-hover:underline">
+                        {lang === "ta"
+                          ? "புள்ளிகள் & சுற்றுகள் →"
+                          : lang === "si"
+                          ? "ලකුණු සහ වට →"
+                          : "Live Points & Rounds →"}
                       </span>
-                      <span className="font-bold text-crimson">
-                        {race.entriesCount} {t.races.bullsUnit}
+                      <span className="text-[11px] text-ink-muted">
+                        {race.teams.length} Teams · {race.rounds.length} Rounds
                       </span>
                     </div>
                   </div>
-                </article>
+                </Link>
               );
             })}
           </div>
