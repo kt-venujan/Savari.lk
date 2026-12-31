@@ -4,12 +4,22 @@ import { RacesProvider } from "@/context/RacesContext";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
+import { ServiceWorkerRegister } from "@/components/layout/ServiceWorkerRegister";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "சவாரி (Savari) — வடக்கு மாகாணம் & இலங்கை மாட்டு வண்டி சவாரி",
   description:
     "யாழ்ப்பாணம், மன்னார், கிளிநொச்சி, வவுனியா மற்றும் இலங்கை முழுவதும் நடைபெறும் பாரம்பரிய மாட்டு வண்டி சவாரி (Savari) போட்டிகள். காளை மாடு வாங்கல்-விற்றல் விரைவில்.",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "சவாரி",
+  },
+  icons: {
+    icon: "/images/Favicon.png",
+    apple: "/images/Favicon.png",
+  },
 };
 
 export const viewport: Viewport = {
