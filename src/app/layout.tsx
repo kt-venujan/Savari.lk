@@ -5,6 +5,9 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
 import { ServiceWorkerRegister } from "@/components/layout/ServiceWorkerRegister";
+import { PageLoader } from "@/components/layout/PageLoader";
+import { TopProgressBar } from "@/components/layout/TopProgressBar";
+import { ScrollToTopButton } from "@/components/layout/ScrollToTopButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#1e1813",
+  themeColor: "#0b4a1e",
 };
 
 export default function RootLayout({
@@ -53,11 +56,15 @@ export default function RootLayout({
       >
         <LanguageProvider>
           <RacesProvider>
+            <PageLoader />
+            <TopProgressBar />
             <div className="min-h-screen flex flex-col bg-parchment text-ink pb-16 md:pb-0">
               <Navbar />
               <main className="flex-1">{children}</main>
               <Footer />
               <MobileBottomNav />
+              <ScrollToTopButton />
+              <ServiceWorkerRegister />
             </div>
           </RacesProvider>
         </LanguageProvider>
