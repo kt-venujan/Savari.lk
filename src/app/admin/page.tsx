@@ -56,6 +56,7 @@ export default function AdminPage() {
     setAccount(nextAccount);
     try {
       localStorage.setItem(AUTH_STORAGE_KEY, JSON.stringify(nextAccount));
+      window.dispatchEvent(new Event("savari-auth-change"));
     } catch {
       // ignore storage errors
     }
@@ -65,6 +66,7 @@ export default function AdminPage() {
     setAccount(null);
     try {
       localStorage.removeItem(AUTH_STORAGE_KEY);
+      window.dispatchEvent(new Event("savari-auth-change"));
     } catch {
       // ignore storage errors
     }
@@ -298,23 +300,14 @@ export default function AdminPage() {
             Manage Races, Teams, Rounds &amp; Points
           </h1>
         </div>
-        <div className="flex items-center gap-2">
-          {activeRace && (
-            <Link
-              href={`/races/${activeRace.id}`}
-              className="bg-crimson hover:bg-crimson-dark text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-sm transition-colors"
-            >
-              View Live Page →
-            </Link>
-          )}
-          <button
-            type="button"
-            onClick={handleSignOut}
-            className="bg-linen hover:bg-border-warm text-ink text-xs font-semibold px-3 py-2.5 rounded-sm border border-border-warm cursor-pointer"
+        {activeRace && (
+          <Link
+            href={`/races/${activeRace.id}`}
+            className="bg-crimson hover:bg-crimson-dark text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-sm transition-colors"
           >
-            Sign Out
-          </button>
-        </div>
+            View Live Page →
+          </Link>
+        )}
       </div>
 
       {/* Create New Race */}

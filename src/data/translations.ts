@@ -140,7 +140,7 @@ export const TRANSLATIONS: Record<
       districtSuffix: "மாவட்டம்",
     },
     marketplace: {
-      badge: "அடுத்த கட்ட மேம்பாடு · காளை மாடு பரிமாற்றம்",
+      badge: "விரைவில் · காளை மாடு பரிமாற்றம்",
       title: "பந்தயக் காளைகள் வாங்கல் & விற்றல் — விரைவில் ஆரம்பம்",
       subtitle:
         "எமது அடுத்த கட்ட மேம்பாட்டில், பந்தயக் காளைகளின் வம்சாவளி, சங்க உறுதிப்படுத்தல் மற்றும் முந்தைய ஓட்டப் பதிவுகளுடன் நேரடியாக வாங்கவும் விற்கவும் முடியும். கீழே மாதிரிப் பட்டியலைப் பார்க்கலாம்.",
@@ -247,13 +247,13 @@ export const TRANSLATIONS: Record<
       districtSuffix: "දිස්ත්‍රික්කය",
     },
     marketplace: {
-      badge: "ඊළඟ අදියර · විශ්වාසදායී ගොන් හුවමාරුව",
+      badge: "ළඟදීම · විශ්වාසදායී ගොන් හුවමාරුව",
       title: "ධාවන ගොනුන් මිලදී ගැනීම සහ විකිණීම — ළඟදීම",
       subtitle:
-        "අපගේ ඊළඟ අදියරේදී, පෙළපත් විස්තර, සංගම් සහතික සහ පෙර ධාවන වාර්තා සමඟ ධාවන ගොනුන් සෘජුවම මිලදී ගැනීමට සහ විකිණීමට හැකි වේ.",
+        "ළඟදීම, පෙළපත් විස්තර, සංගම් සහතික සහ පෙර ධාවන වාර්තා සමඟ ධාවන ගොනුන් සෘජුවම මිලදී ගැනීමට සහ විකිණීමට හැකි වේ.",
       previewNoticeTitle: "දැනට පෙරදසුන් අදියරේ පවතී",
       previewNoticeBody:
-        "සෘජු මිලදී ගැනීම සහ විකිණීම 2 වන අදියරේදී විවෘත වේ. ප්‍රමුඛතාවය සඳහා පහතින් ලියාපදිංචි වන්න.",
+        "සෘජු මිලදී ගැනීම සහ විකිණීම ළඟදීම විවෘත වේ. ප්‍රමුඛතාවය සඳහා පහතින් ලියාපදිංචි වන්න.",
       previewTag: "පෙරදසුන",
       estValuation: "ඇස්තමේන්තු මිල",
       opensSoon: "ළඟදීම",
@@ -354,13 +354,13 @@ export const TRANSLATIONS: Record<
       districtSuffix: "District",
     },
     marketplace: {
-      badge: "Phase II Upgrade · Verified Bull Exchange",
-      title: "Buy & Sell Racing Bulls — Launching Next",
+      badge: "Coming Soon · Verified Bull Exchange",
+      title: "Buy & Sell Racing Bulls — Coming Soon",
       subtitle:
-        "In our next upgrade, stable owners and breeders will trade racing bulls directly with verified pedigree details, guild endorsements, and track timings. Preview upcoming listings below.",
+        "Soon, stable owners and breeders will trade racing bulls directly with verified pedigree details, guild endorsements, and track timings. Preview upcoming listings below.",
       previewNoticeTitle: "Currently in Preview Mode",
       previewNoticeBody:
-        "Direct buying & selling opens in Phase II. Join the early access list below to list or inquire first.",
+        "Direct buying & selling opens soon. Join the early access list below to list or inquire first.",
       previewTag: "Preview",
       estValuation: "Est. Valuation",
       opensSoon: "Opens Soon",

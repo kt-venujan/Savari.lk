@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
@@ -21,6 +21,35 @@ export function Navbar() {
   const router = useRouter();
   const t = TRANSLATIONS[lang];
   const [searchQuery, setSearchQuery] = useState("");
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+  useEffect(() => {
+    const syncAuth = () => {
+      try {
+        setIsLoggedIn(Boolean(localStorage.getItem("savari_organizer_auth_v1")));
+      } catch {
+        setIsLoggedIn(false);
+      }
+    };
+    syncAuth();
+    window.addEventListener("storage", syncAuth);
+    window.addEventListener("savari-auth-change", syncAuth);
+    return () => {
+      window.removeEventListener("storage", syncAuth);
+      window.removeEventListener("savari-auth-change", syncAuth);
+    };
+  }, [pathname]);
+
+  const handleSignOut = () => {
+    try {
+      localStorage.removeItem("savari_organizer_auth_v1");
+    } catch {
+      // ignore storage errors
+    }
+    setIsLoggedIn(false);
+    window.dispatchEvent(new Event("savari-auth-change"));
+    router.push("/");
+  };
 
   const liveItems = races
     .filter((r) => r.statusKey === "live")
@@ -147,17 +176,42 @@ export function Navbar() {
                   className="bg-transparent text-xs text-ink placeholder:text-ink-muted focus:outline-none w-32 md:w-40"
                 />
               </form>
-              <Link
-                href="/admin"
-                aria-label="Organizer Admin Sign In"
-                title="Organizer Admin Sign In"
-                className="inline-flex items-center justify-center p-1 text-ink hover:text-crimson transition-colors"
-              >
-                <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" strokeWidth="1.9" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="8" r="4" />
-                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" strokeLinecap="round" />
-                </svg>
-              </Link>
+              {isLoggedIn ? (
+                <button
+                  type="button"
+                  onClick={handleSignOut}
+                  aria-label="Sign Out"
+                  title="Sign Out"
+                  className="inline-flex items-center justify-center p-1 text-ink hover:text-[#b82210] transition-colors cursor-pointer"
+                >
+                  <svg
+                    className="w-5 h-5 sm:w-6 sm:h-6"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.9"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </button>
+              ) : (
+                <Link
+                  href="/admin"
+                  aria-label="Organizer Admin Sign In"
+                  title="Organizer Admin Sign In"
+                  className="inline-flex items-center justify-center p-1 text-ink hover:text-crimson transition-colors"
+                >
+                  <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" strokeWidth="1.9" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" strokeLinecap="round" />
+                  </svg>
+                </Link>
+              )}
             </div>
           </div>
         </div>

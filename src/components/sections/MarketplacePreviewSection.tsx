@@ -21,26 +21,17 @@ export function MarketplacePreviewSection() {
       className="pt-12 sm:pt-20 pb-8 sm:pb-12 bg-linen border-t border-border-warm"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8 sm:mb-12">
-          <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-brass/20 border border-brass/50 text-ink text-xs font-bold mb-3">
-              <TradeSealIcon className="w-4 h-4 text-crimson shrink-0" />
-              <span>{t.marketplace.badge}</span>
-            </div>
-            <h2 className="font-serif text-2xl sm:text-4xl font-bold text-ink leading-tight">
-              {t.marketplace.title}
-            </h2>
-            <p className="text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
-              {t.marketplace.subtitle}
-            </p>
+        <div className="mb-8 sm:mb-12 max-w-2xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-brass/20 border border-brass/50 text-ink text-xs font-bold mb-3">
+            <TradeSealIcon className="w-4 h-4 text-crimson shrink-0" />
+            <span>{t.marketplace.badge}</span>
           </div>
-
-          <div className="bg-cream border border-border-warm px-4 py-3 rounded-sm text-xs sm:text-sm text-ink-muted lg:max-w-xs">
-            <span className="font-semibold text-ink block mb-0.5">
-              {t.marketplace.previewNoticeTitle}
-            </span>
-            {t.marketplace.previewNoticeBody}
-          </div>
+          <h2 className="font-serif text-2xl sm:text-4xl font-bold text-ink leading-tight">
+            {t.marketplace.title}
+          </h2>
+          <p className="text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
+            {t.marketplace.subtitle}
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">

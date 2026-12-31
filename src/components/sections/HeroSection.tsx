@@ -81,7 +81,9 @@ export function HeroSection() {
             </p>
           </div>
           <div>
-            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">Phase II</p>
+            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">
+              {lang === "ta" ? "விரைவில்" : lang === "si" ? "ළඟදීම" : "Soon"}
+            </p>
             <p className="text-[11px] sm:text-xs text-parchment/80 mt-0.5 leading-snug">
               {t.hero.stats.phase2}
             </p>
