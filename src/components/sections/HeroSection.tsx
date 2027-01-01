@@ -16,7 +16,7 @@ export function HeroSection() {
   const t = TRANSLATIONS[lang];
 
   return (
-    <section className="relative border-b border-border-warm bg-ink text-parchment overflow-hidden min-h-[500px] sm:min-h-[560px] lg:min-h-[600px] flex items-center">
+    <section className="relative bg-ink text-parchment overflow-hidden min-h-[500px] sm:min-h-[560px] lg:min-h-[600px] flex items-center">
       <div className="absolute inset-0">
         <Image
           src="/images/hero-race.jpg"

@@ -125,10 +125,10 @@ export const TRANSLATIONS: Record<
     },
     races: {
       eyebrow: "வடக்கு மாகாண சவாரி அறிவித்தல்",
-      title: "நடைபெறும் & வரவிருக்கும் வடக்கு சவாரிகள்",
+      title: "நடைபெறும் & வரவிருக்கும் சவாரிகள்",
       subtitle:
         "யாழ்ப்பாணம், கிளிநொச்சி/வன்னி, முல்லைத்தீவு மற்றும் மன்னார் மாவட்ட போட்டி அட்டவணை.",
-      provinceLabel: "மாகாணம்:",
+      provinceLabel: "மாவட்டம்:",
       statusLabel: "நிலை:",
       allIsland: "அனைத்தும்",
       allStatus: "அனைத்தும்",
@@ -195,14 +195,14 @@ export const TRANSLATIONS: Record<
     },
     footer: {
       tagline:
-        "வடக்கு மாகாணம் மற்றும் இலங்கை முழுவதும் உள்ள மாட்டு வண்டி சவாரி களங்கள், சங்கங்கள் மற்றும் ஆர்வலர்களை இணைக்கும் பாரம்பரிய தளம்.",
+        "வடக்கு மாகாணத்தில் உள்ள மாட்டு வண்டி சவாரி களங்கள், சங்கங்கள் மற்றும் ஆர்வலர்களை இணைக்கும் பாரம்பரிய தளம்.",
       platformHeading: "தளம்",
       submitHeading: "உங்கள் ஊர் சவாரியை பதிவு செய்ய",
       submitBody:
         "உங்கள் கிராமம் அல்லது மாவட்டத்தில் மாட்டு வண்டி சவாரி ஏற்பாடு செய்கிறீர்களா? திகதி, தூரம் மற்றும் சங்க விவரங்களைப் பகிர்ந்து அறிவித்தலில் இணையுங்கள்.",
-      registryDesk: "பதிவு மையம்: யாழ்ப்பாணம் · மன்னார் · கிளிநொச்சி · வவுனியா · சிலாபம்",
-      copyright: "சவாரி (Savari). இலங்கைக்காக உருவாக்கப்பட்டது.",
-      bottomNote: "பாரம்பரிய மாட்டு வண்டி சவாரி பதிவு",
+      registryDesk: "பதிவு மையம்: யாழ்ப்பாணம் · கிளிநொச்சி · முல்லைத்தீவு · மன்னார்",
+      copyright: "சவாரி (Savari).",
+      bottomNote: "",
     },
   },
   si: {
@@ -235,7 +235,7 @@ export const TRANSLATIONS: Record<
       title: "වත්මන් සහ ඉදිරි උතුරු සවාරි තරඟ",
       subtitle:
         "යාපනය, කිලිනොච්චි/වන්නි, මුලතිව් සහ මන්නාරම දිස්ත්‍රික් තරඟ කාලසටහන්.",
-      provinceLabel: "පළාත:",
+      provinceLabel: "දිස්ත්‍රික්කය:",
       statusLabel: "තත්ත්වය:",
       allIsland: "මුළු දිවයින",
       allStatus: "සියල්ල",
@@ -302,14 +302,14 @@ export const TRANSLATIONS: Record<
     },
     footer: {
       tagline:
-        "උතුරු පළාත සහ ශ්‍රී ලංකාව පුරා ගොන් කරත්ත සවාරි ධාවන පථ, සංගම් සහ ලෝලීන් සම්බන්ධ කරන පාරම්පරික වේදිකාව.",
+        "උතුරු පළාතේ ගොන් කරත්ත සවාරි ධාවන පථ, සංගම් සහ ලෝලීන් සම්බන්ධ කරන පාරම්පරික වේදිකාව.",
       platformHeading: "වේදිකාව",
       submitHeading: "ඔබේ ගමේ තරඟයක් එක් කරන්න",
       submitBody:
         "දිස්ත්‍රික් හෝ උත්සව සවාරි තරඟයක් සංවිධානය කරනවාද? දිනය, දුර සහ සංගමයේ විස්තර අප වෙත එවන්න.",
-      registryDesk: "ලේඛන අංශය: යාපනය · මන්නාරම · කිලිනොච්චිය · වවුනියාව · හලාවත",
-      copyright: "සවාරි (Savari). ශ්‍රී ලංකාව වෙනුවෙන්.",
-      bottomNote: "පාරම්පරික ගොන් කරත්ත සවාරි ලේඛනය",
+      registryDesk: "ලේඛන අංශය: යාපනය · කිලිනොච්චි · මුලතිව් · මන්නාරම",
+      copyright: "සවාරි (Savari).",
+      bottomNote: "",
     },
   },
   en: {
@@ -342,7 +342,7 @@ export const TRANSLATIONS: Record<
       title: "Current & Upcoming Northern Races",
       subtitle:
         "Verified schedules across Jaffna, Kilinochchi / Vanni, Mullaitivu, and Mannar.",
-      provinceLabel: "Province:",
+      provinceLabel: "District:",
       statusLabel: "Status:",
       allIsland: "All Island",
       allStatus: "All",
@@ -409,14 +409,14 @@ export const TRANSLATIONS: Record<
     },
     footer: {
       tagline:
-        "Sri Lanka's traditional bull racing directory — uniting Northern Province and island-wide tracks, guilds, and enthusiasts.",
+        "Northern Province's traditional bull racing directory — uniting local tracks, guilds, and enthusiasts.",
       platformHeading: "Platform",
       submitHeading: "Submit a Village Race",
       submitBody:
         "Organizing a district or festival Savari race? Share your track date, distance, and club details to be listed in the gazette.",
-      registryDesk: "Registry Desk: Jaffna · Mannar · Kilinochchi · Vavuniya · Chilaw",
-      copyright: "Savari (சவாரி). Built for Sri Lanka.",
-      bottomNote: "Traditional Bull Racing Registry",
+      registryDesk: "Registry Desk: Jaffna · Kilinochchi · Mullaitivu · Mannar",
+      copyright: "Savari (சவாரி).",
+      bottomNote: "",
     },
   },
 };

@@ -116,15 +116,15 @@ export function MarketplacePreviewSection() {
           {c.note}
         </p>
 
-        <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
-          <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/30 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full">
+        <div className="mt-6">
+          <button
+            type="button"
+            disabled
+            className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/30 text-white/80 text-xs sm:text-sm font-semibold px-6 py-2.5 rounded-full cursor-not-allowed"
+          >
             <BullHeadIcon className="w-4 h-4 text-brass-light" />
-            <span>{c.buy}</span>
-          </span>
-          <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/30 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full">
-            <BullHeadIcon className="w-4 h-4 text-brass-light" />
-            <span>{c.sell}</span>
-          </span>
+            <span>{c.badge}</span>
+          </button>
         </div>
       </FadeIn>
     </section>

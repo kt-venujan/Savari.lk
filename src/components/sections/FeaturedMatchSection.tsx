@@ -139,17 +139,26 @@ export function FeaturedMatchSection() {
   const { lang } = useLanguage();
   const l = LABELS[lang];
   const [index, setIndex] = useState(0);
+  const [isMobile, setIsMobile] = useState(false);
   const [timeLeft, setTimeLeft] = useState<TimeLeft | null>(null);
 
-  const race = SPOTLIGHT_RACES[index];
-
-  // Auto-rotate every 6 seconds
   useEffect(() => {
+    const check = () => setIsMobile(window.innerWidth < 1024);
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
+  }, []);
+
+  const race = isMobile ? SPOTLIGHT_RACES[0] : SPOTLIGHT_RACES[index];
+
+  // Auto-rotate every 6 seconds on desktop/web view only
+  useEffect(() => {
+    if (isMobile) return;
     const rotate = setInterval(() => {
       setIndex((prev) => (prev + 1) % SPOTLIGHT_RACES.length);
     }, 6000);
     return () => clearInterval(rotate);
-  }, []);
+  }, [isMobile]);
 
   // Update countdown only when the active race has a confirmed date
   useEffect(() => {
@@ -171,7 +180,7 @@ export function FeaturedMatchSection() {
 
   return (
     <section className="w-full bg-ink">
-      <FadeIn className="relative w-full bg-ink overflow-hidden lg:min-h-[380px]">
+      <FadeIn className="relative w-full bg-ink overflow-hidden lg:h-[420px]">
         {/* Background Photo: full-bleed on mobile, left ~52% on desktop */}
         <div className="absolute inset-0 lg:right-[46%]" aria-hidden="true">
           <Image
@@ -193,7 +202,7 @@ export function FeaturedMatchSection() {
 
         {/* Right Panel with clean Diagonal Slanted Cut on Desktop */}
         <div
-          className="relative z-10 lg:ml-[44%] lg:w-[56%] p-5 sm:p-8 lg:py-12 lg:pr-14 lg:pl-28 flex flex-col justify-center text-white lg:min-h-[400px] lg:bg-gradient-to-br lg:from-[#0b4a1e] lg:via-[#102916] lg:to-ink lg:[clip-path:polygon(8%_0,100%_0,100%_100%,0%_100%)]"
+          className="relative z-10 lg:ml-[44%] lg:w-[56%] p-5 sm:p-8 lg:py-10 lg:pr-14 lg:pl-28 flex flex-col justify-center text-white lg:h-[420px] lg:bg-gradient-to-br lg:from-[#0b4a1e] lg:via-[#102916] lg:to-ink lg:[clip-path:polygon(8%_0,100%_0,100%_100%,0%_100%)]"
         >
           <span className="lg:hidden inline-flex self-start items-center gap-1.5 bg-brass text-ink text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm mb-3">
             <TrackFlagIcon className="w-3 h-3" />
@@ -205,7 +214,7 @@ export function FeaturedMatchSection() {
               <span>{race.dateTime[lang]}</span>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="hidden lg:flex items-center gap-2">
               <span className="text-xs font-semibold text-parchment/75 tabular-nums">
                 {pad(index + 1)} / {pad(SPOTLIGHT_RACES.length)}
               </span>

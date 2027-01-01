@@ -69,11 +69,8 @@ export function Footer() {
             <h4 className="text-xs font-bold uppercase tracking-[0.14em] text-brass-light mb-3.5">
               {t.footer.submitHeading}
             </h4>
-            <p className="text-sm text-parchment/75 leading-relaxed mb-3">
+            <p className="text-sm text-parchment/75 leading-relaxed">
               {t.footer.submitBody}
-            </p>
-            <p className="text-xs text-brass-light font-medium">
-              {t.footer.registryDesk}
             </p>
           </div>
         </div>
