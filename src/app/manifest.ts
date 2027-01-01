@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "சவாரி (Savari) — Sri Lanka Bull Racing",
+    name: "சவாரி (Savari) — Northern Province Bull Cart Racing",
     short_name: "சவாரி",
     description:
-      "Northern Province & Sri Lanka traditional bullock cart racing live schedules, points table, and heritage.",
+      "Northern Province traditional bullock cart racing live schedules, points table, and heritage.",
     start_url: "/",
     display: "standalone",
     background_color: "#f8f7f3",

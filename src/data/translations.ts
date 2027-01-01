@@ -100,7 +100,7 @@ export const TRANSLATIONS: Record<
 > = {
   ta: {
     brandName: "சவாரி",
-    brandSubtitle: "இலங்கை மாட்டு வண்டி சவாரி பதிவு",
+    brandSubtitle: "வடக்கு மாகாண மாட்டு வண்டி சவாரி",
     liveTicker: "நேரடி சவாரி: வடமராட்சி (பருத்தித்துறை) & சாவகச்சேரி களங்கள் செயலில் உள்ளன",
     nav: {
       races: "பந்தயங்கள்",
@@ -110,10 +110,10 @@ export const TRANSLATIONS: Record<
       waitlistCta: "விற்பனை பதிவு",
     },
     hero: {
-      badge: "வடக்கு மாகாணம் & இலங்கை சவாரி",
-      title: "இலங்கை பாரம்பரிய மாட்டு வண்டி சவாரி",
+      badge: "வடக்கு மாகாண மாட்டு வண்டி சவாரி",
+      title: "வடக்கு மாகாண மாட்டு வண்டி சவாரி",
       subtitle:
-        "யாழ்ப்பாணம், மன்னார், கிளிநொச்சி மற்றும் நாடளாவிய நேரடி சவாரி அட்டவணை.",
+        "யாழ்ப்பாணம், கிளிநொச்சி/வன்னி, முல்லைத்தீவு மற்றும் மன்னார் நேரடி சவாரி அட்டவணை.",
       ctaRaces: "இன்றைய சவாரிகள்",
       ctaExchange: "காளை விற்பனை",
       stats: {
@@ -324,10 +324,10 @@ export const TRANSLATIONS: Record<
       waitlistCta: "Buy & Sell Waitlist",
     },
     hero: {
-      badge: "Northern Province & Island-Wide Savari",
-      title: "Sri Lanka Traditional Bull Cart Racing",
+      badge: "Northern Province Savari",
+      title: "Northern Province Bull Cart Racing",
       subtitle:
-        "Live race schedules across Jaffna, Mannar, Kilinochchi, and Sri Lanka.",
+        "Live race schedules across Jaffna, Kilinochchi / Vanni, Mullaitivu, and Mannar.",
       ctaRaces: "Today's Races",
       ctaExchange: "Bull Exchange",
       stats: {

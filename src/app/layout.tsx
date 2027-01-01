@@ -12,9 +12,9 @@ import { InstallAppPrompt } from "@/components/layout/InstallAppPrompt";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "சவாரி (Savari) — வடக்கு மாகாணம் & இலங்கை மாட்டு வண்டி சவாரி",
+  title: "சவாரி (Savari) — வடக்கு மாகாண மாட்டு வண்டி சவாரி",
   description:
-    "யாழ்ப்பாணம், மன்னார், கிளிநொச்சி, வவுனியா மற்றும் இலங்கை முழுவதும் நடைபெறும் பாரம்பரிய மாட்டு வண்டி சவாரி (Savari) போட்டிகள். காளை மாடு வாங்கல்-விற்றல் விரைவில்.",
+    "யாழ்ப்பாணம், கிளிநொச்சி/வன்னி, முல்லைத்தீவு மற்றும் மன்னார் மாவட்டங்களில் நடைபெறும் பாரம்பரிய மாட்டு வண்டி சவாரி (Savari) போட்டிகள்.",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
