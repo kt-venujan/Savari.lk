@@ -124,10 +124,10 @@ export const TRANSLATIONS: Record<
       },
     },
     races: {
-      eyebrow: "இலங்கை சவாரி அறிவித்தல்",
-      title: "நடைபெறும் & வரவிருக்கும் மாட்டு வண்டி சவாரிகள்",
+      eyebrow: "வடக்கு மாகாண சவாரி அறிவித்தல்",
+      title: "நடைபெறும் & வரவிருக்கும் வடக்கு சவாரிகள்",
       subtitle:
-        "வடக்கு மாகாணம் மற்றும் இலங்கை முழுவதும் உள்ள மாவட்ட சவாரி சங்கங்களின் உறுதிப்படுத்தப்பட்ட போட்டி அட்டவணை.",
+        "யாழ்ப்பாணம், கிளிநொச்சி/வன்னி, முல்லைத்தீவு மற்றும் மன்னார் மாவட்ட போட்டி அட்டவணை.",
       provinceLabel: "மாகாணம்:",
       statusLabel: "நிலை:",
       allIsland: "அனைத்தும்",
@@ -231,10 +231,10 @@ export const TRANSLATIONS: Record<
       },
     },
     races: {
-      eyebrow: "දිවයින පුරා තරඟ ගැසට් පත්‍රය",
-      title: "වත්මන් සහ ඉදිරි ගොන් කරත්ත සවාරි තරඟ",
+      eyebrow: "උතුරු පළාත් තරඟ ගැසට් පත්‍රය",
+      title: "වත්මන් සහ ඉදිරි උතුරු සවාරි තරඟ",
       subtitle:
-        "උතුරු පළාත සහ දිවයින පුරා දිස්ත්‍රික් සවාරි සංගම් විසින් තහවුරු කරන ලද තරඟ කාලසටහන්.",
+        "යාපනය, කිලිනොච්චි/වන්නි, මුලතිව් සහ මන්නාරම දිස්ත්‍රික් තරඟ කාලසටහන්.",
       provinceLabel: "පළාත:",
       statusLabel: "තත්ත්වය:",
       allIsland: "මුළු දිවයින",
@@ -338,10 +338,10 @@ export const TRANSLATIONS: Record<
       },
     },
     races: {
-      eyebrow: "Island-Wide Race Gazette",
-      title: "Current & Upcoming Races Across Sri Lanka",
+      eyebrow: "Northern Province Race Gazette",
+      title: "Current & Upcoming Northern Races",
       subtitle:
-        "Verified schedules from Northern Province and island-wide district racing associations. Tap a province or status to filter.",
+        "Verified schedules across Jaffna, Kilinochchi / Vanni, Mullaitivu, and Mannar.",
       provinceLabel: "Province:",
       statusLabel: "Status:",
       allIsland: "All Island",

@@ -39,23 +39,6 @@ export function HeritageSection() {
             <p className="text-sm sm:text-base text-ink-muted mt-3.5 leading-relaxed">
               {t.heritage.body}
             </p>
-
-            <div className="mt-5 space-y-3 border-t border-border-warm pt-5">
-              <div className="flex items-start gap-3">
-                <CartWheelIcon className="w-5 h-5 text-brass shrink-0 mt-0.5" />
-                <p className="text-sm text-ink-muted leading-relaxed">
-                  <strong className="text-ink">{t.heritage.point1Title}</strong>{" "}
-                  {t.heritage.point1Body}
-                </p>
-              </div>
-              <div className="flex items-start gap-3">
-                <CartWheelIcon className="w-5 h-5 text-brass shrink-0 mt-0.5" />
-                <p className="text-sm text-ink-muted leading-relaxed">
-                  <strong className="text-ink">{t.heritage.point2Title}</strong>{" "}
-                  {t.heritage.point2Body}
-                </p>
-              </div>
-            </div>
           </div>
         </FadeIn>
       </div>

@@ -28,7 +28,7 @@ interface RacesContextValue {
   ) => void;
 }
 
-const STORAGE_KEY = "savari_managed_races_v1";
+const STORAGE_KEY = "savari_managed_races_v3";
 
 const RacesContext = createContext<RacesContextValue | null>(null);
 

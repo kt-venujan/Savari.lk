@@ -34,7 +34,7 @@ export function HeroSection() {
             {t.hero.title}
           </h1>
 
-          <p className="hidden sm:block text-sm sm:text-lg text-parchment/90 leading-relaxed max-w-2xl mb-7 sm:mb-9 min-h-[48px] sm:min-h-[58px]">
+          <p className="text-sm sm:text-lg text-parchment/90 leading-relaxed max-w-2xl mb-6 sm:mb-9 min-h-[44px] sm:min-h-[58px]">
             {t.hero.subtitle}
           </p>
 

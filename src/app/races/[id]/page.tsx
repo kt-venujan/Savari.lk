@@ -241,6 +241,36 @@ export default function LiveRaceDetailPage() {
           </div>
         </section>
       </div>
+
+      {/* Embedded YouTube Live Stream (shown for live races) */}
+      {isLive && (
+        <section className="mt-6 bg-cream border border-[#b82210]/40 rounded-sm overflow-hidden">
+          <div className="px-5 py-3.5 border-b border-border-warm bg-[#b82210]/5 flex items-center justify-between">
+            <h2 className="text-base sm:text-lg font-bold text-ink flex items-center gap-2">
+              <span className="w-2.5 h-2.5 rounded-full bg-[#b82210] animate-pulse" />
+              <span>
+                {lang === "ta"
+                  ? "நேரடி ஒளிபரப்பு (Live Stream)"
+                  : lang === "si"
+                  ? "සජීවී විකාශය (Live Stream)"
+                  : "Live Stream"}
+              </span>
+            </h2>
+            <span className="text-xs font-bold text-[#b82210] uppercase tracking-wider">
+              YouTube Live
+            </span>
+          </div>
+          <div className="relative aspect-video w-full bg-black">
+            <iframe
+              src="https://www.youtube.com/embed/6HvqOcz3gY8?rel=0"
+              title={`${title} — Live Stream`}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              className="w-full h-full border-0"
+            />
+          </div>
+        </section>
+      )}
     </div>
   );
 }

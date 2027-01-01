@@ -3,103 +3,130 @@
 import React from "react";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
-import { TRANSLATIONS } from "@/data/translations";
-import { BULL_MARKET_PREVIEW, pickText } from "@/data/races";
 import {
   TradeSealIcon,
   BullHeadIcon,
-  MapPinLankaIcon,
 } from "@/components/icons/TraditionalIcons";
 import { FadeIn } from "@/components/layout/MotionWrapper";
 
+const COPY = {
+  ta: {
+    badge: "விரைவில்",
+    title: "காளை வாங்கல் & விற்றல்",
+    note: "வடக்கு மாகாண பந்தயக் காளைகளுக்கான நம்பகமான தளம்.",
+    buy: "காளை வாங்க",
+    sell: "காளை விற்க",
+  },
+  si: {
+    badge: "ළඟදීම",
+    title: "ගොන් මිලදී ගැනීම සහ විකිණීම",
+    note: "උතුරු පළාතේ ධාවන ගොනුන් සඳහා විශ්වාසදායී වේදිකාවක්.",
+    buy: "ගොනුන් මිලදී ගන්න",
+    sell: "ගොනුන් විකුණන්න",
+  },
+  en: {
+    badge: "Coming Soon",
+    title: "Buy & Sell Racing Bulls",
+    note: "A trusted local exchange for Northern Province racing bulls.",
+    buy: "Buy Bulls",
+    sell: "Sell Bulls",
+  },
+};
+
 export function MarketplacePreviewSection() {
   const { lang } = useLanguage();
-  const t = TRANSLATIONS[lang];
+  const c = COPY[lang];
 
   return (
     <section
       id="marketplace"
-      className="pt-12 sm:pt-20 pb-8 sm:pb-12 bg-linen border-t border-border-warm"
+      className="relative w-full min-h-[280px] sm:min-h-[340px] bg-ink overflow-hidden flex items-center justify-center"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <FadeIn className="mb-8 sm:mb-12 max-w-2xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-brass/20 border border-brass/50 text-[#b82210] text-xs font-bold mb-3">
-            <TradeSealIcon className="w-4 h-4 text-[#b82210] shrink-0" />
-            <span>{t.marketplace.badge}</span>
+      {/* 5-Photo Heritage Collage Background (2 left · 1 tall center · 2 right) */}
+      <div
+        className="absolute inset-0 grid grid-cols-1 md:grid-cols-3 gap-0"
+        aria-hidden="true"
+      >
+        {/* Left stacked pair */}
+        <div className="hidden md:grid grid-rows-2 h-full">
+          <div className="relative w-full h-full">
+            <Image
+              src="/images/bull-1.jpg"
+              alt=""
+              fill
+              className="object-cover object-center"
+            />
           </div>
-          <h2 className="font-serif text-2xl sm:text-4xl font-bold text-ink leading-tight">
-            {t.marketplace.title}
-          </h2>
-          <p className="hidden sm:block text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
-            {t.marketplace.subtitle}
-          </p>
-        </FadeIn>
+          <div className="relative w-full h-full">
+            <Image
+              src="/images/bull-2.jpg"
+              alt=""
+              fill
+              className="object-cover object-center"
+            />
+          </div>
+        </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
-          {BULL_MARKET_PREVIEW.map((bull) => (
-            <article
-              key={bull.id}
-              className="bg-cream border border-border-warm rounded-sm overflow-hidden flex flex-col"
-            >
-              <div className="relative h-52 sm:h-56 w-full bg-ink/10">
-                <Image
-                  src={bull.image}
-                  alt={pickText(bull.name, lang)}
-                  fill
-                  className="object-cover"
-                />
-                <span className="absolute top-3 left-3 bg-ink/85 text-brass-light text-[11px] font-bold px-2.5 py-1 rounded-sm">
-                  {t.marketplace.previewTag}
-                </span>
-              </div>
+        {/* Center tall focal image (Kaalai) */}
+        <div className="relative w-full h-full">
+          <Image
+            src="/images/bull-champion.jpg"
+            alt=""
+            fill
+            className="object-cover object-center"
+          />
+        </div>
 
-              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
-                <div>
-                  <div className="flex items-start justify-between gap-2 mb-1">
-                    <h3 className="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
-                      {pickText(bull.name, lang)}
-                    </h3>
-                    <span className="text-xs font-semibold text-crimson shrink-0">
-                      {pickText(bull.age, lang)}
-                    </span>
-                  </div>
-                  <p className="text-xs text-ink-muted mb-3">
-                    {pickText(bull.breed, lang)}
-                  </p>
-
-                  <div className="space-y-1.5 text-xs sm:text-sm text-ink-muted border-t border-border-warm pt-3">
-                    <div className="flex items-center gap-2">
-                      <MapPinLankaIcon className="w-4 h-4 text-brass shrink-0" />
-                      <span>{pickText(bull.district, lang)}</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <BullHeadIcon className="w-4 h-4 text-brass shrink-0" />
-                      <span>{pickText(bull.trackClass, lang)}</span>
-                    </div>
-                    <p className="text-xs text-ink pt-1 font-medium">
-                      {pickText(bull.record, lang)}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="mt-4 pt-3 border-t border-border-warm flex items-center justify-between gap-2">
-                  <div>
-                    <span className="block text-[11px] text-ink-muted">
-                      {t.marketplace.estValuation}
-                    </span>
-                    <span className="font-serif text-sm sm:text-base font-bold text-ink">
-                      {bull.estimatedRange}
-                    </span>
-                  </div>
-                  <span className="text-[11px] font-semibold text-ink-muted bg-linen px-2.5 py-1 rounded-sm border border-border-warm shrink-0">
-                    {t.marketplace.opensSoon}
-                  </span>
-                </div>
-              </div>
-            </article>
-          ))}
+        {/* Right stacked pair */}
+        <div className="hidden md:grid grid-rows-2 h-full">
+          <div className="relative w-full h-full">
+            <Image
+              src="/images/bull-3.jpg"
+              alt=""
+              fill
+              className="object-cover object-center"
+            />
+          </div>
+          <div className="relative w-full h-full">
+            <Image
+              src="/images/bull-4.jpg"
+              alt=""
+              fill
+              className="object-cover object-center"
+            />
+          </div>
         </div>
       </div>
+
+      {/* Dark scrim for crisp centered text readability */}
+      <div className="absolute inset-0 bg-black/58" aria-hidden="true" />
+
+      {/* Centered Foreground Title & Coming Soon Badge */}
+      <FadeIn className="relative z-10 text-center px-4 sm:px-6 py-12 sm:py-16 max-w-2xl mx-auto">
+        <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-brass text-ink text-xs font-bold uppercase tracking-wider mb-4 shadow-md">
+          <TradeSealIcon className="w-3.5 h-3.5 shrink-0" />
+          <span>{c.badge}</span>
+        </div>
+
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+          {c.title}
+        </h2>
+
+        <p className="text-sm sm:text-base text-parchment/90 mt-3 drop-shadow-sm">
+          {c.note}
+        </p>
+
+        <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
+          <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/30 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full">
+            <BullHeadIcon className="w-4 h-4 text-brass-light" />
+            <span>{c.buy}</span>
+          </span>
+          <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/30 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full">
+            <BullHeadIcon className="w-4 h-4 text-brass-light" />
+            <span>{c.sell}</span>
+          </span>
+        </div>
+      </FadeIn>
     </section>
   );
 }

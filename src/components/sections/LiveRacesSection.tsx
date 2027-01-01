@@ -22,10 +22,10 @@ import { FadeIn } from "@/components/layout/MotionWrapper";
 
 const PROVINCE_KEYS: Array<"all" | ProvinceKey> = [
   "all",
-  "northern",
-  "north_western",
-  "western",
-  "southern",
+  "jaffna",
+  "kilinochchi",
+  "mullaitivu",
+  "mannar",
 ];
 
 const STATUS_KEYS: Array<"all" | RaceStatusKey> = [
@@ -174,7 +174,7 @@ export function LiveRacesSection() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
             {filteredRaces.map((race) => {
               const isLive = race.statusKey === "live";
-              const isNorthern = race.provinceKey === "northern";
+              const isNorthern = race.provinceKey === "jaffna";
               const title =
                 lang === "ta"
                   ? race.titleTa

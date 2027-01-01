@@ -79,7 +79,7 @@ export default function AdminPage() {
   // Create Race form state
   const [titleEn, setTitleEn] = useState("");
   const [district, setDistrict] = useState("Jaffna");
-  const [provinceKey, setProvinceKey] = useState<ProvinceKey>("northern");
+  const [provinceKey, setProvinceKey] = useState<ProvinceKey>("jaffna");
   const [trackName, setTrackName] = useState("");
   const [dateLabel, setDateLabel] = useState("Today");
 
@@ -337,10 +337,10 @@ export default function AdminPage() {
             onChange={(e) => setProvinceKey(e.target.value as ProvinceKey)}
             className="bg-parchment border border-border-warm rounded-sm px-3 py-2.5 text-sm"
           >
-            <option value="northern">Northern Province</option>
-            <option value="north_western">North Western</option>
-            <option value="western">Western</option>
-            <option value="southern">Southern</option>
+            <option value="jaffna">Jaffna</option>
+            <option value="kilinochchi">Kilinochchi / Vanni</option>
+            <option value="mullaitivu">Mullaitivu</option>
+            <option value="mannar">Mannar</option>
           </select>
           <button
             type="submit"

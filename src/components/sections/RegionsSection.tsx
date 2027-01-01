@@ -12,10 +12,10 @@ import {
 import { FadeIn } from "@/components/layout/MotionWrapper";
 
 const REGION_IMAGES: Record<ProvinceKey, string> = {
-  northern: "/images/region-northern.jpg",
-  north_western: "/images/region-wayamba.jpg",
-  western: "/images/region-western.jpg",
-  southern: "/images/region-southern.jpg",
+  jaffna: "/images/district-jaffna.jpg",
+  kilinochchi: "/images/district-kilinochchi.jpg",
+  mullaitivu: "/images/district-mullaitivu.jpg",
+  mannar: "/images/district-mannar.jpg",
 };
 
 export function RegionsSection() {
@@ -73,16 +73,7 @@ export function RegionsSection() {
                 </div>
               </div>
 
-              <div className="p-4 sm:p-5 pt-3.5 mt-auto border-t border-white/10 space-y-2.5">
-                <div className="flex items-center justify-between gap-2 bg-black/25 border border-white/10 rounded-sm px-3 h-[38px]">
-                  <span className="text-[11px] font-medium text-parchment/70">
-                    {t.regions.clubsLabel.replace(":", "")}
-                  </span>
-                  <span className="text-xs font-bold text-white whitespace-nowrap">
-                    {circuit.registeredClubs} {t.regions.registeredUnit}
-                  </span>
-                </div>
-
+              <div className="p-4 sm:p-5 pt-3.5 mt-auto border-t border-white/10">
                 <div className="bg-black/25 border-l-2 border-brass rounded-r-sm px-3 py-2 h-[66px] flex flex-col justify-center">
                   <span className="block text-[10px] font-bold uppercase tracking-wider text-parchment/60 mb-0.5">
                     {t.regions.notableLabel.replace(":", "")}

@@ -1,7 +1,7 @@
 import { Lang } from "@/context/LanguageContext";
 
 export type RaceStatusKey = "live" | "weekend" | "upcoming";
-export type ProvinceKey = "northern" | "north_western" | "western" | "southern";
+export type ProvinceKey = "jaffna" | "kilinochchi" | "mullaitivu" | "mannar";
 
 export interface LocalizedText {
   ta: string;
@@ -48,25 +48,25 @@ export interface BullListingPreview {
 }
 
 export const PROVINCE_LABELS: Record<ProvinceKey, LocalizedText> = {
-  northern: {
-    ta: "வடக்கு",
-    si: "උතුරු",
-    en: "Northern",
+  jaffna: {
+    ta: "யாழ்ப்பாணம்",
+    si: "යාපනය",
+    en: "Jaffna",
   },
-  north_western: {
-    ta: "வடமேல்",
-    si: "වයඹ",
-    en: "North Western",
+  kilinochchi: {
+    ta: "கிளிநொச்சி",
+    si: "කිලිනොච්චි",
+    en: "Kilinochchi / Vanni",
   },
-  western: {
-    ta: "மேல்",
-    si: "බස්නාහිර",
-    en: "Western",
+  mullaitivu: {
+    ta: "முல்லைத்தீவு",
+    si: "මුලතිව්",
+    en: "Mullaitivu",
   },
-  southern: {
-    ta: "தெற்கு",
-    si: "දකුණු",
-    en: "Southern",
+  mannar: {
+    ta: "மன்னார்",
+    si: "මන්නාරම",
+    en: "Mannar",
   },
 };
 
@@ -94,20 +94,20 @@ export function pickText(text: LocalizedText, lang: Lang): string {
 
 export const CURRENT_RACES: RaceEvent[] = [
   {
-    id: "jaffna-point-pedro-2026",
+    id: "jaffna-vaddukoddai-2027",
     title: {
-      ta: "வடமராட்சி பருத்தித்துறை பாரம்பரிய சவாரி",
-      si: "වඩමාරච්චි පේදුරුතුඩුව සවාරි තරඟය",
-      en: "Vadamarachchi Point Pedro Traditional Savari",
+      ta: "வட்டுக்கோட்டை பாரம்பரிய சவாரி",
+      si: "වඩ්ඩුකෝට්ටෙයි සවාරි තරඟය",
+      en: "Vaddukoddai Traditional Savari",
     },
     district: { ta: "யாழ்ப்பாணம்", si: "යාපනය", en: "Jaffna" },
-    provinceKey: "northern",
+    provinceKey: "jaffna",
     trackName: {
-      ta: "பருத்தித்துறை கடற்கரை மணல் களம்",
-      si: "පේදුරුතුඩුව වෙරළබඩ වැලි ධාවන පථය",
-      en: "Point Pedro Coastal Sand Track",
+      ta: "வட்டுக்கோட்டை – அராலி சவாரி களம்",
+      si: "වඩ්ඩුකෝට්ටෙයි – අරාලි පිටිය",
+      en: "Vaddukoddai – Araly Track",
     },
-    dateLabel: { ta: "இன்று, டிச 30", si: "අද, දෙසැ 30", en: "Today, 30 Dec" },
+    dateLabel: { ta: "இன்று", si: "අද", en: "Today" },
     timeLabel: "07:30 AM – 03:30 PM",
     distance: { ta: "400மீ மணல் களம்", si: "මීටර් 400 වැලි පථය", en: "400m Sand Track" },
     raceClass: {
@@ -115,59 +115,149 @@ export const CURRENT_RACES: RaceEvent[] = [
       si: "A-කාණ්ඩය සහ යුගල කරත්ත",
       en: "A-Class Open & Pair Cart",
     },
-    entriesCount: 46,
+    entriesCount: 44,
     statusKey: "live",
     organizer: {
-      ta: "வடமராட்சி மாட்டு வண்டி சவாரி சங்கம்",
-      si: "වඩමාරච්චි සවාරි සංගමය",
-      en: "Vadamarachchi Savari Racing Guild",
+      ta: "வட்டுக்கோட்டை சவாரி சங்கம்",
+      si: "වඩ්ඩුකෝට්ටෙයි සවාරි සංගමය",
+      en: "Vaddukoddai Savari Association",
     },
   },
   {
-    id: "jaffna-chavakachcheri-2026",
+    id: "jaffna-neervely-2027",
     title: {
-      ta: "தென்மராட்சி சாவகச்சேரி தைப்பொங்கல் சவாரி",
-      si: "චාවකච්චේරි තෛපොංගල් සවාරි",
-      en: "Thenmarachchi Chavakachcheri Pongal Savari",
+      ta: "நீர்வேலி – மட்டுவில் தைப்பொங்கல் சவாரி",
+      si: "නීර්වේලි – මඩ්ඩුවිල් තෛපොංගල් සවාරි",
+      en: "Neervely – Madduvil Pongal Savari",
     },
     district: { ta: "யாழ்ப்பாணம்", si: "යාපනය", en: "Jaffna" },
-    provinceKey: "northern",
+    provinceKey: "jaffna",
     trackName: {
-      ta: "சாவகச்சேரி சங்கத்தானை வெளி",
-      si: "චාවකච්චේරි සංගත්තානෙයි පිටිය",
-      en: "Sangaththanai Open Ground, Chavakachcheri",
+      ta: "நீர்வேலி பொது சவாரி வெளி",
+      si: "නීර්වේලි පොදු ධාවන පිටිය",
+      en: "Neervely Open Ground",
     },
-    dateLabel: { ta: "இன்று, டிச 30", si: "අද, දෙසැ 30", en: "Today, 30 Dec" },
+    dateLabel: { ta: "இன்று", si: "අද", en: "Today" },
     timeLabel: "08:00 AM – 04:00 PM",
     distance: { ta: "350மீ செம்மண் களம்", si: "මීටර් 350 රතු පස් පථය", en: "350m Earth Track" },
     raceClass: {
-      ta: "A-பிரிவு & B-பிரிவு இளம் காளைகள்",
+      ta: "A-பிரிவு & B-பிரிவு",
       si: "A සහ B කාණ්ඩය",
-      en: "A-Class & B-Class Young Bulls",
+      en: "A-Class & B-Class",
     },
-    entriesCount: 39,
+    entriesCount: 38,
     statusKey: "live",
     organizer: {
-      ta: "தென்மராட்சி சவாரி நலன்புரி சங்கம்",
-      si: "තෙන්මාරච්චි සවාරි සංගමය",
-      en: "Thenmarachchi Savari Association",
+      ta: "நீர்வேலி சவாரி நலன்புரி சங்கம்",
+      si: "නීර්වේලි සවාරි සංගමය",
+      en: "Neervely Savari Guild",
     },
   },
   {
-    id: "mannar-pesalai-2027",
+    id: "jaffna-mathagal-2027",
     title: {
-      ta: "மன்னார் பேசாலை கடற்கரை சவாரி கிண்ணம்",
-      si: "මන්නාරම පේසාලෙයි සවාරි කුසලානය",
-      en: "Mannar Pesalai Coastal Savari Cup",
+      ta: "மாதகல் கடற்கரை சவாரி",
+      si: "මාතගල් වෙරළබඩ සවාරි",
+      en: "Mathagal Coastal Savari",
     },
-    district: { ta: "மன்னார்", si: "මන්නාරම", en: "Mannar" },
-    provinceKey: "northern",
+    district: { ta: "யாழ்ப்பாணம்", si: "යාපනය", en: "Jaffna" },
+    provinceKey: "jaffna",
     trackName: {
-      ta: "பேசாலை – தலைமன்னார் மணல் களம்",
-      si: "පේසාලෙයි වැලි ධාවන පථය",
-      en: "Pesalai Coastal Sand Plains",
+      ta: "மாதகல் கடற்கரை மணல் களம்",
+      si: "මාතගල් වෙරළබඩ වැලි පථය",
+      en: "Mathagal Coastal Sand Track",
     },
     dateLabel: { ta: "சனி, ஜன 03", si: "සෙන, ජන 03", en: "Sat, 03 Jan" },
+    timeLabel: "08:00 AM – 03:30 PM",
+    distance: { ta: "400மீ மணல் களம்", si: "මීටර් 400 වැලි පථය", en: "400m Sand Track" },
+    raceClass: {
+      ta: "திறந்த பிரிவு",
+      si: "විවෘත තරඟය",
+      en: "Open Sprint",
+    },
+    entriesCount: 32,
+    statusKey: "weekend",
+    organizer: {
+      ta: "மாதகல் சவாரி கழகம்",
+      si: "මාතගල් සවාරි සමාජය",
+      en: "Mathagal Savari Club",
+    },
+  },
+  {
+    id: "kilinochchi-kandavalai-2027",
+    title: {
+      ta: "கண்டாவளை – புளியம்பொக்கணை சவாரி",
+      si: "කණ්ඩාවලෙයි – පුලියම්පොක්කනෙයි සවාරි",
+      en: "Kandavalai – Puliyampokkanai Savari",
+    },
+    district: { ta: "கிளிநொச்சி / வன்னி", si: "කිලිනොච්චි / වන්නි", en: "Kilinochchi / Vanni" },
+    provinceKey: "kilinochchi",
+    trackName: {
+      ta: "புளியம்பொக்கணை சவாரி மைதானம்",
+      si: "පුලියම්පොක්කනෙයි ධාවන පිටිය",
+      en: "Puliyampokkanai Racing Ground",
+    },
+    dateLabel: { ta: "ஞாயிறு, ஜன 04", si: "ඉරිදා, ජන 04", en: "Sun, 04 Jan" },
+    timeLabel: "08:30 AM – 04:30 PM",
+    distance: { ta: "300மீ நேரடி களம்", si: "මීටර් 300 ධාවන පථය", en: "300m Straight Track" },
+    raceClass: {
+      ta: "வன்னி திறந்த பிரிவு",
+      si: "වන්නි විවෘත තරඟය",
+      en: "Vanni Open",
+    },
+    entriesCount: 31,
+    statusKey: "weekend",
+    organizer: {
+      ta: "வன்னி சவாரி கழகம்",
+      si: "වන්නි සවාරි සමාජය",
+      en: "Vanni Savari Club",
+    },
+  },
+  {
+    id: "mullaitivu-vattappalai-2027",
+    title: {
+      ta: "முல்லைத்தீவு வற்றாப்பளை தைப்பொங்கல் சவாரி",
+      si: "මුලතිව් වට්ටප්පලෙයි තෛපොංගල් සවාරි",
+      en: "Mullaitivu Vattappalai Pongal Savari",
+    },
+    district: { ta: "முல்லைத்தீவு", si: "මුලතිව්", en: "Mullaitivu" },
+    provinceKey: "mullaitivu",
+    trackName: {
+      ta: "வற்றாப்பளை சவாரி களம், முல்லைத்தீவு",
+      si: "වට්ටප්පලෙයි ධාවන පිටිය, මුලතිව්",
+      en: "Vattappalai Track, Mullaitivu",
+    },
+    dateLabel: { ta: "15 ஜன 2027", si: "15 ජන 2027", en: "15 Jan 2027" },
+    timeLabel: "08:30 AM – 04:00 PM",
+    distance: { ta: "350மீ மண் களம்", si: "මීටර් 350 පස් පථය", en: "350m Earth Track" },
+    raceClass: {
+      ta: "A-பிரிவு & இளம் காளைகள்",
+      si: "A-කාණ්ඩය",
+      en: "A-Class & Young Bulls",
+    },
+    entriesCount: 28,
+    statusKey: "upcoming",
+    organizer: {
+      ta: "முல்லைத்தீவு சவாரி சங்கம்",
+      si: "මුලතිව් සවාරි සංගමය",
+      en: "Mullaitivu Savari Guild",
+    },
+  },
+  {
+    id: "mannar-coastal-2027",
+    title: {
+      ta: "மன்னார் கடற்கரை சவாரி கிண்ணம்",
+      si: "මන්නාරම වෙරළබඩ සවාරි කුසලානය",
+      en: "Mannar Coastal Savari Cup",
+    },
+    district: { ta: "மன்னார்", si: "මන්නාරම", en: "Mannar" },
+    provinceKey: "mannar",
+    trackName: {
+      ta: "மன்னார் கடற்கரை மணல் களம்",
+      si: "මන්නාරම වැලි ධාවන පථය",
+      en: "Mannar Coastal Sand Track",
+    },
+    dateLabel: { ta: "ஞாயிறு, ஜன 11", si: "ඉරිදා, ජන 11", en: "Sun, 11 Jan" },
     timeLabel: "08:00 AM – 04:00 PM",
     distance: { ta: "400மீ மணல் களம்", si: "මීටර් 400 වැලි පථය", en: "400m Sand Track" },
     raceClass: {
@@ -176,265 +266,115 @@ export const CURRENT_RACES: RaceEvent[] = [
       en: "Mannar Open Sprint",
     },
     entriesCount: 34,
-    statusKey: "weekend",
+    statusKey: "upcoming",
     organizer: {
       ta: "மன்னார் மாவட்ட சவாரி ஒன்றியம்",
       si: "මන්නාරම දිස්ත්‍රික් සවාරි සංගමය",
       en: "Mannar District Savari Union",
     },
   },
-  {
-    id: "kilinochchi-poonakary-2027",
-    title: {
-      ta: "கிளிநொச்சி – பூநகரி பாரம்பரிய சவாரி",
-      si: "කිලිනොච්චි පූනකරි සවාරි තරඟය",
-      en: "Kilinochchi Poonakary Heritage Savari",
-    },
-    district: { ta: "கிளிநொச்சி", si: "කිලිනොච්චිය", en: "Kilinochchi" },
-    provinceKey: "northern",
-    trackName: {
-      ta: "பூநகரி பொது சவாரி மைதானம்",
-      si: "පූනකරි පොදු ධාවන පිටිය",
-      en: "Poonakary Public Racing Ground",
-    },
-    dateLabel: { ta: "ஞாயிறு, ஜன 04", si: "ඉරිදා, ජන 04", en: "Sun, 04 Jan" },
-    timeLabel: "08:30 AM – 04:30 PM",
-    distance: { ta: "300மீ நேரடி களம்", si: "මීටර් 300 ධාවන පථය", en: "300m Straight Track" },
-    raceClass: {
-      ta: "வன்னி திறந்த பிரிவு & புதிய காளைகள்",
-      si: "වන්නි විවෘත සහ ආධුනික",
-      en: "Vanni Open & Novice Bulls",
-    },
-    entriesCount: 31,
-    statusKey: "weekend",
-    organizer: {
-      ta: "கிளிநொச்சி வன்னி சவாரி கழகம்",
-      si: "කිලිනොච්චි වන්නි සවාරි සමාජය",
-      en: "Kilinochchi Vanni Savari Club",
-    },
-  },
-  {
-    id: "vavuniya-nedunkerny-2027",
-    title: {
-      ta: "வவுனியா நெடுங்கேணி தைத்திருநாள் சவாரி",
-      si: "වවුනියාව නෙදුන්කේනි සවාරි",
-      en: "Vavuniya Nedunkerny Harvest Savari",
-    },
-    district: { ta: "வவுனியா", si: "වවුනියාව", en: "Vavuniya" },
-    provinceKey: "northern",
-    trackName: {
-      ta: "நெடுங்கேணி வயல்வெளி சவாரி களம்",
-      si: "නෙදුන්කේනි ධාවන පිටිය",
-      en: "Nedunkerny Plains Track",
-    },
-    dateLabel: { ta: "சனி, ஜன 10", si: "සෙන, ජන 10", en: "Sat, 10 Jan" },
-    timeLabel: "08:30 AM – 04:00 PM",
-    distance: { ta: "300மீ மண் களம்", si: "මීටර් 300 පස් පථය", en: "300m Earth Track" },
-    raceClass: {
-      ta: "வடக்கு அழைப்புப் பிரிவு",
-      si: "උතුරු ආරාධිත තරඟය",
-      en: "Northern Invitation Open",
-    },
-    entriesCount: 28,
-    statusKey: "upcoming",
-    organizer: {
-      ta: "வவுனியா மாவட்ட சவாரி சங்கம்",
-      si: "වවුනියාව දිස්ත්‍රික් සවාරි සංගමය",
-      en: "Vavuniya District Savari Guild",
-    },
-  },
-  {
-    id: "chilaw-mahawewa-2027",
-    title: {
-      ta: "சிலாபம் மஹாவெவ பாரம்பரிய சவாரி",
-      si: "හලාවත මහවැව පාරම්පරික තිරික්කල් තරඟය",
-      en: "Chilaw Mahawewa Wayamba Sprint",
-    },
-    district: { ta: "புத்தளம்", si: "පුත්තලම", en: "Puttalam" },
-    provinceKey: "north_western",
-    trackName: {
-      ta: "மஹாவெவ தென்னந்தோப்பு களம்",
-      si: "මහවැව පොල් වත්ත ධාවන පථය",
-      en: "Mahawewa Coconut Grove Track",
-    },
-    dateLabel: { ta: "ஞாயிறு, ஜன 11", si: "ඉරිදා, ජන 11", en: "Sun, 11 Jan" },
-    timeLabel: "09:00 AM – 05:00 PM",
-    distance: { ta: "400மீ மண் களம்", si: "මීටර් 400 පස් පථය", en: "400m Earth Track" },
-    raceClass: {
-      ta: "வயம்ப A-பிரிவு சாம்பியன்",
-      si: "වයඹ A-කාණ්ඩය",
-      en: "Wayamba A-Class Champion",
-    },
-    entriesCount: 42,
-    statusKey: "upcoming",
-    organizer: {
-      ta: "சிலாபம் சவாரி சங்கம்",
-      si: "හලාවත තිරික්කල් සංගමය",
-      en: "Chilaw Racing Guild",
-    },
-  },
-  {
-    id: "negombo-kochchikade-2027",
-    title: {
-      ta: "நீர்கொழும்பு கொச்சிக்கடை சவாரி கிண்ணம்",
-      si: "මීගමුව කොච්චිකඩේ තිරික්කල් කුසලානය",
-      en: "Negombo Kochchikade Coastal Cup",
-    },
-    district: { ta: "கம்பஹா", si: "ගම්පහ", en: "Gampaha" },
-    provinceKey: "western",
-    trackName: {
-      ta: "கொச்சிக்கடை செம்மணல் களம்",
-      si: "කොච්චිකඩේ රතු වැලි පථය",
-      en: "Kochchikade Red-Sand Track",
-    },
-    dateLabel: { ta: "சனி, ஜன 17", si: "සෙන, ජන 17", en: "Sat, 17 Jan" },
-    timeLabel: "08:30 AM – 04:30 PM",
-    distance: { ta: "300மீ நேரடி களம்", si: "මීටර් 300 ධාවන පථය", en: "300m Straight" },
-    raceClass: {
-      ta: "மேல் மாகாண திறந்த பிரிவு",
-      si: "බස්නාහිර විවෘත තරඟය",
-      en: "Western Open & Pair Cart",
-    },
-    entriesCount: 36,
-    statusKey: "upcoming",
-    organizer: {
-      ta: "நீர்கொழும்பு பாரம்பரிய சவாரி சங்கம்",
-      si: "මීගමුව පාරම්පරික කරත්ත සංගමය",
-      en: "Negombo Traditional Cart Association",
-    },
-  },
-  {
-    id: "matara-weligama-2027",
-    title: {
-      ta: "மாத்தறை வெலிகம தெற்கு சவாரி விழா",
-      si: "මාතර වැලිගම රුහුණු ගොන් රේස් උළෙල",
-      en: "Matara Weligama Ruhunu Savari Festival",
-    },
-    district: { ta: "மாத்தறை", si: "මාතර", en: "Matara" },
-    provinceKey: "southern",
-    trackName: {
-      ta: "வெலிகம உள்நாட்டு களம்",
-      si: "වැලිගම ධාවන පිටිය",
-      en: "Weligama Inland Track",
-    },
-    dateLabel: { ta: "ஞாயிறு, ஜன 25", si: "ඉරිදා, ජන 25", en: "Sun, 25 Jan" },
-    timeLabel: "09:00 AM – 04:00 PM",
-    distance: { ta: "250மீ மண் களம்", si: "මීටර් 250 පස් පථය", en: "250m Earth Track" },
-    raceClass: {
-      ta: "தெற்கு அழைப்புப் பிரிவு",
-      si: "රුහුණු ආරාධිත තරඟය",
-      en: "Southern Invitation Open",
-    },
-    entriesCount: 24,
-    statusKey: "upcoming",
-    organizer: {
-      ta: "ருஹுணு சவாரி சங்கம்",
-      si: "රුහුණු උරුම ධාවන සංගමය",
-      en: "Ruhunu Heritage Racing Society",
-    },
-  },
 ];
 
 export const REGIONAL_CIRCUITS: RegionalCircuit[] = [
   {
-    id: "northern",
+    id: "jaffna",
     featured: true,
     region: {
-      ta: "வடக்கு மாகாணம் (முதன்மை)",
-      si: "උතුරු පළාත (ප්‍රධාන)",
-      en: "Northern Province (Primary)",
+      ta: "யாழ்ப்பாணம்",
+      si: "යාපනය",
+      en: "Jaffna",
     },
     districts: {
-      ta: "யாழ்ப்பாணம் · மன்னார் · கிளிநொச்சி · வவுனியா · முல்லைத்தீவு",
-      si: "යාපනය · මන්නාරම · කිලිනොච්චිය · වවුනියාව · මුලතිව්",
-      en: "Jaffna · Mannar · Kilinochchi · Vavuniya · Mullaitivu",
-    },
-    activeTracks: 18,
-    registeredClubs: 38,
-    seasonNote: {
-      ta: "முக்கிய காலம்: தைப்பொங்கல் & ஆலயத் திருவிழாக்கள்",
-      si: "ප්‍රධාන කාලය: තෛපොංගල් සහ උත්සව සමය",
-      en: "Peak: Thai Pongal & Temple Festivals",
-    },
-    famousTrack: {
-      ta: "பருத்தித்துறை & சாவகச்சேரி",
-      si: "පේදුරුතුඩුව සහ චාවකච්චේරි",
-      en: "Point Pedro & Chavakachcheri",
-    },
-  },
-  {
-    id: "north_western",
-    region: {
-      ta: "வடமேல் (வயம்ப)",
-      si: "වයඹ පළාත",
-      en: "Wayamba (North Western)",
-    },
-    districts: {
-      ta: "சிலாபம் · வென்னப்புவ · குருநாகல் · புத்தளம்",
-      si: "හලාවත · වෙන්නප්පුව · කුරුණෑගල · පුත්තලම",
-      en: "Chilaw · Wennappuwa · Kurunegala · Puttalam",
-    },
-    activeTracks: 12,
-    registeredClubs: 26,
-    seasonNote: {
-      ta: "டிசம்பர் – ஏப்ரல் சீசன்",
-      si: "දෙසැම්බර් – අප්‍රේල් සමය",
-      en: "Season: Dec – Apr",
-    },
-    famousTrack: {
-      ta: "மஹாவெவ & மாரவில",
-      si: "මහවැව සහ මාරවිල",
-      en: "Mahawewa & Marawila",
-    },
-  },
-  {
-    id: "western",
-    region: {
-      ta: "மேல் மாகாண கடற்கரை",
-      si: "බස්නාහිර වෙරළ තීරය",
-      en: "Western Coastal Belt",
-    },
-    districts: {
-      ta: "நீர்கொழும்பு · கொச்சிக்கடை · ஜா-எல",
-      si: "මීගමුව · කොච්චිකඩේ · ජා-ඇල",
-      en: "Negombo · Kochchikade · Ja-Ela",
-    },
-    activeTracks: 8,
-    registeredClubs: 18,
-    seasonNote: {
-      ta: "ஆண்டு முழுவதும் திருவிழா சவாரிகள்",
-      si: "වසර පුරා උත්සව තරඟ",
-      en: "Year-round Festival Meets",
-    },
-    famousTrack: {
-      ta: "கொச்சிக்கடை செம்மணல் களம்",
-      si: "කොච්චිකඩේ රතු වැලි පථය",
-      en: "Kochchikade Red-Sand Track",
-    },
-  },
-  {
-    id: "southern",
-    region: {
-      ta: "தென் மாகாணம் (ருஹுணு)",
-      si: "දකුණු පළාත (රුහුණ)",
-      en: "Ruhunu (Southern)",
-    },
-    districts: {
-      ta: "மாத்தறை · வெலிகம · தங்காலை · காலி",
-      si: "මාතර · වැලිගම · තංගල්ල · ගාල්ල",
-      en: "Matara · Weligama · Tangalle · Galle",
+      ta: "வட்டுக்கோட்டை · அராலி · மட்டுவில் · நீர்வேலி · மாதகல்",
+      si: "වඩ්ඩුකෝට්ටෙයි · අරාලි · මඩ්ඩුවිල් · නීර්වේලි · මාතගල්",
+      en: "Vaddukoddai · Araly · Madduvil · Neervely · Mathagal",
     },
     activeTracks: 5,
-    registeredClubs: 11,
+    registeredClubs: 22,
     seasonNote: {
-      ta: "சித்திரை புத்தாண்டு & கடற்கரை விழாக்கள்",
-      si: "අලුත් අවුරුදු සහ වෙරළ උත්සව",
-      en: "Avurudu & Coastal Festivals",
+      ta: "தைப்பொங்கல் & ஆலயத் திருவிழா",
+      si: "තෛපොංගල් සහ උත්සව සමය",
+      en: "Thai Pongal & Temple Festivals",
     },
     famousTrack: {
-      ta: "வெலிகம களம்",
-      si: "වැලිගම ධාවන පිටිය",
-      en: "Weligama Inland Ground",
+      ta: "வட்டுக்கோட்டை & நீர்வேலி",
+      si: "වඩ්ඩුකෝට්ටෙයි සහ නීර්වේලි",
+      en: "Vaddukoddai & Neervely",
+    },
+  },
+  {
+    id: "kilinochchi",
+    region: {
+      ta: "கிளிநொச்சி / வன்னி",
+      si: "කිලිනොච්චි / වන්නි",
+      en: "Kilinochchi / Vanni",
+    },
+    districts: {
+      ta: "கண்டாவளை · புளியம்பொக்கணை",
+      si: "කණ්ඩාවලෙයි · පුලියම්පොක්කනෙයි",
+      en: "Kandavalai · Puliyampokkanai",
+    },
+    activeTracks: 2,
+    registeredClubs: 12,
+    seasonNote: {
+      ta: "வன்னி அறுவடை சீசன்",
+      si: "වන්නි අස්වනු සමය",
+      en: "Vanni Harvest Season",
+    },
+    famousTrack: {
+      ta: "கண்டாவளை & புளியம்பொக்கணை",
+      si: "කණ්ඩාවලෙයි සහ පුලියම්පොක්කනෙයි",
+      en: "Kandavalai & Puliyampokkanai",
+    },
+  },
+  {
+    id: "mullaitivu",
+    region: {
+      ta: "முல்லைத்தீவு",
+      si: "මුලතිව්",
+      en: "Mullaitivu",
+    },
+    districts: {
+      ta: "விசுவமடு · வற்றாப்பளை",
+      si: "විශ්වමඩු · වට්ටප්පලෙයි",
+      en: "Visuvamadu · Vattappalai",
+    },
+    activeTracks: 2,
+    registeredClubs: 9,
+    seasonNote: {
+      ta: "வற்றாப்பளை திருவிழா",
+      si: "වට්ටප්පලෙයි උත්සවය",
+      en: "Vattappalai Festival",
+    },
+    famousTrack: {
+      ta: "விசுவமடு & வற்றாப்பளை",
+      si: "විශ්වමඩු සහ වට්ටප්පලෙයි",
+      en: "Visuvamadu & Vattappalai",
+    },
+  },
+  {
+    id: "mannar",
+    region: {
+      ta: "மன்னார்",
+      si: "මන්නාරම",
+      en: "Mannar",
+    },
+    districts: {
+      ta: "மன்னார் கடற்கரை & மாவட்ட களங்கள்",
+      si: "මන්නාරම වෙරළබඩ ධාවන පථ",
+      en: "Mannar Coastal & District Tracks",
+    },
+    activeTracks: 3,
+    registeredClubs: 11,
+    seasonNote: {
+      ta: "கடற்கரை சவாரி விழாக்கள்",
+      si: "වෙරළබඩ උත්සව",
+      en: "Coastal Savari Festivals",
+    },
+    famousTrack: {
+      ta: "மன்னார் கடற்கரை களம்",
+      si: "මන්නාරම වෙරළ පථය",
+      en: "Mannar Coastal Track",
     },
   },
 ];
@@ -443,9 +383,9 @@ export const BULL_MARKET_PREVIEW: BullListingPreview[] = [
   {
     id: "bull-01",
     name: {
-      ta: "வடமராட்சி வெள்ளை ராஜா",
-      si: "වඩමාරච්චි සුදු රාජා",
-      en: "Vadamarachchi Vellai Raja",
+      ta: "வட்டுக்கோட்டை வெள்ளை ராஜா",
+      si: "වඩ්ඩුකෝට්ටෙයි සුදු රාජා",
+      en: "Vaddukoddai Vellai Raja",
     },
     breed: {
       ta: "யாழ்ப்பாண பாரம்பரிய பந்தய இனம் (வெள்ளை)",
@@ -453,7 +393,7 @@ export const BULL_MARKET_PREVIEW: BullListingPreview[] = [
       en: "Jaffna Traditional Racing Line (White-Grey)",
     },
     age: { ta: "4 வருடம் 6 மாதம்", si: "අවු. 4 මාස 6", en: "4 Yrs 6 Mos" },
-    district: { ta: "பருத்தித்துறை, யாழ்ப்பாணம்", si: "පේදුරුතුඩුව, යාපනය", en: "Point Pedro, Jaffna" },
+    district: { ta: "வட்டுக்கோட்டை, யாழ்ப்பாணம்", si: "වඩ්ඩුකෝට්ටෙයි, යාපනය", en: "Vaddukoddai, Jaffna" },
     trackClass: {
       ta: "A-பிரிவு தனி வண்டி",
       si: "A-කාණ්ඩය තනි කරත්ත",
@@ -480,7 +420,7 @@ export const BULL_MARKET_PREVIEW: BullListingPreview[] = [
       en: "Mannar-Vanni Sprint Line",
     },
     age: { ta: "3 வருடம் 9 மாதம்", si: "අවු. 3 මාස 9", en: "3 Yrs 9 Mos" },
-    district: { ta: "பேசாலை, மன்னார்", si: "පේසාලෙයි, මන්නාරම", en: "Pesalai, Mannar" },
+    district: { ta: "மன்னார்", si: "මන්නාරම", en: "Mannar" },
     trackClass: {
       ta: "B-பிரிவு வளரும் வேகக் காளை",
       si: "B-කාණ්ඩය නැගී එන ධාවක",
@@ -497,17 +437,17 @@ export const BULL_MARKET_PREVIEW: BullListingPreview[] = [
   {
     id: "bull-03",
     name: {
-      ta: "சாவகச்சேரி வீரன்",
-      si: "චාවකච්චේරි වීරන්",
-      en: "Chavakachcheri Veeran",
+      ta: "நீர்வேலி வீரன்",
+      si: "නීර්වේලි වීරන්",
+      en: "Neervely Veeran",
     },
     breed: {
-      ta: "தென்மராட்சி இரட்டை வண்டி சாம்பியன்",
-      si: "තෙන්මාරච්චි යුගල කරත්ත ශූරයා",
-      en: "Thenmarachchi Pair-Cart Champion",
+      ta: "யாழ்ப்பாண இரட்டை வண்டி சாம்பியன்",
+      si: "යාපනය යුගල කරත්ත ශූරයා",
+      en: "Jaffna Pair-Cart Champion",
     },
     age: { ta: "5 வருடம் 2 மாதம்", si: "අවු. 5 මාස 2", en: "5 Yrs 2 Mos" },
-    district: { ta: "சாவகச்சேரி, யாழ்ப்பாணம்", si: "චාවකච්චේරි, යාපනය", en: "Chavakachcheri, Jaffna" },
+    district: { ta: "நீர்வேலி, யாழ்ப்பாணம்", si: "නීර්වේලි, යාපනය", en: "Neervely, Jaffna" },
     trackClass: {
       ta: "A-பிரிவு & இரட்டை வண்டி முன்னணி",
       si: "A-කාණ්ඩය සහ යුගල කරත්ත",
