@@ -18,6 +18,7 @@ import {
   CartWheelIcon,
   OrnamentalDivider,
 } from "@/components/icons/TraditionalIcons";
+import { FadeIn } from "@/components/layout/MotionWrapper";
 
 const PROVINCE_KEYS: Array<"all" | ProvinceKey> = [
   "all",
@@ -69,17 +70,17 @@ export function LiveRacesSection() {
   return (
     <section id="races" className="py-12 sm:py-20 bg-parchment">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="max-w-2xl mb-6 sm:mb-10">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-crimson mb-1.5">
+        <FadeIn className="max-w-2xl mb-6 sm:mb-10">
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#b82210] mb-1.5">
             {t.races.eyebrow}
           </p>
           <h2 className="font-serif text-2xl sm:text-4xl font-bold text-ink leading-tight">
             {t.races.title}
           </h2>
-          <p className="text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
+          <p className="hidden sm:block text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
             {t.races.subtitle}
           </p>
-        </div>
+        </FadeIn>
 
         {/* Search by Race Name or Location */}
         <div className="mb-4">
@@ -100,10 +101,10 @@ export function LiveRacesSection() {
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder={
                 lang === "ta"
-                  ? "போட்டி பெயர் அல்லது இடத்தைத் தேடுக..."
+                  ? "இடத்தைத் தேடுக..."
                   : lang === "si"
-                  ? "තරඟය හෝ ස්ථානය සොයන්න..."
-                  : "Search by race name or location (e.g. Jaffna, Mannar)..."
+                  ? "ස්ථානය සොයන්න..."
+                  : "Search location..."
               }
               className="w-full bg-cream border border-border-warm rounded-sm pl-10 pr-4 py-3 text-sm text-ink placeholder:text-ink-muted focus:outline-none focus:border-crimson"
             />

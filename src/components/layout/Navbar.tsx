@@ -75,7 +75,23 @@ export function Navbar() {
     router.push(q ? `/races?q=${encodeURIComponent(q)}` : "/races");
   };
 
-  const today = "31 December, 2026";
+  const [today, setToday] = useState("");
+
+  useEffect(() => {
+    const updateDate = () => {
+      const now = new Date();
+      setToday(
+        now.toLocaleDateString("en-GB", {
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+        })
+      );
+    };
+    updateDate();
+    const timer = setInterval(updateDate, 60 * 60 * 1000);
+    return () => clearInterval(timer);
+  }, []);
 
   const navLinks = [
     { href: "/races", label: t.nav.races },

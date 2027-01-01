@@ -8,6 +8,7 @@ import { ServiceWorkerRegister } from "@/components/layout/ServiceWorkerRegister
 import { PageLoader } from "@/components/layout/PageLoader";
 import { TopProgressBar } from "@/components/layout/TopProgressBar";
 import { ScrollToTopButton } from "@/components/layout/ScrollToTopButton";
+import { InstallAppPrompt } from "@/components/layout/InstallAppPrompt";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -37,8 +38,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ta">
+    <html lang="ta" translate="no" className="notranslate">
       <head>
+        <meta name="google" content="notranslate" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
@@ -63,6 +65,7 @@ export default function RootLayout({
               <main className="flex-1">{children}</main>
               <Footer />
               <MobileBottomNav />
+              <InstallAppPrompt />
               <ScrollToTopButton />
               <ServiceWorkerRegister />
             </div>

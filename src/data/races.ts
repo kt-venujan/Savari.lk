@@ -49,40 +49,40 @@ export interface BullListingPreview {
 
 export const PROVINCE_LABELS: Record<ProvinceKey, LocalizedText> = {
   northern: {
-    ta: "வடக்கு மாகாணம்",
-    si: "උතුරු පළාත",
+    ta: "வடக்கு",
+    si: "උතුරු",
     en: "Northern",
   },
   north_western: {
-    ta: "வடமேல் மாகாணம்",
-    si: "වයඹ පළාත",
+    ta: "வடமேல்",
+    si: "වයඹ",
     en: "North Western",
   },
   western: {
-    ta: "மேல் மாகாணம்",
-    si: "බස්නාහිර පළාත",
+    ta: "மேல்",
+    si: "බස්නාහිර",
     en: "Western",
   },
   southern: {
-    ta: "தென் மாகாணம்",
-    si: "දකුණු පළාත",
+    ta: "தெற்கு",
+    si: "දකුණු",
     en: "Southern",
   },
 };
 
 export const STATUS_LABELS: Record<RaceStatusKey, LocalizedText> = {
   live: {
-    ta: "இன்று நேரடி",
-    si: "අද සජීවී",
+    ta: "நேரடி",
+    si: "සජීවී",
     en: "Live Today",
   },
   weekend: {
-    ta: "இந்த வார இறுதி",
-    si: "මෙම සති අන්තයේ",
+    ta: "வார இறுதி",
+    si: "සති අන්තය",
     en: "This Weekend",
   },
   upcoming: {
-    ta: "வரவிருக்கும்",
+    ta: "அடுத்து",
     si: "ඉදිරියේදී",
     en: "Upcoming",
   },

@@ -5,15 +5,16 @@ import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import { TRANSLATIONS } from "@/data/translations";
 import { CartWheelIcon } from "@/components/icons/TraditionalIcons";
+import { FadeIn } from "@/components/layout/MotionWrapper";
 
 export function HeritageSection() {
   const { lang } = useLanguage();
   const t = TRANSLATIONS[lang];
 
   return (
-    <section id="heritage" className="pb-16 sm:pb-24 bg-parchment">
+    <section id="heritage" className="py-12 sm:py-20 bg-parchment">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center">
+        <FadeIn className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center">
           <div className="lg:col-span-6">
             <div className="relative aspect-[16/11] w-full rounded-sm overflow-hidden border border-border-warm bg-ink/10">
               <Image
@@ -29,7 +30,7 @@ export function HeritageSection() {
           </div>
 
           <div className="lg:col-span-6">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-crimson mb-1.5">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#b82210] mb-1.5">
               {t.heritage.eyebrow}
             </p>
             <h2 className="font-serif text-2xl sm:text-4xl font-bold text-ink leading-tight">
@@ -56,7 +57,7 @@ export function HeritageSection() {
               </div>
             </div>
           </div>
-        </div>
+        </FadeIn>
       </div>
     </section>
   );

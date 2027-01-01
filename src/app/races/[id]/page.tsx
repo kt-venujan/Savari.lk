@@ -56,12 +56,23 @@ export default function LiveRaceDetailPage() {
         >
           ← {lang === "ta" ? "பந்தயங்களுக்கு திரும்ப" : lang === "si" ? "තරඟ වෙත ආපසු" : "Back to Races"}
         </Link>
-        <Link
-          href={`/admin?race=${race.id}`}
-          className="text-xs font-semibold bg-linen hover:bg-border-warm text-ink px-3 py-1.5 rounded-sm border border-border-warm transition-colors"
+        <a
+          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+            `${race.trackName}, ${race.district}, Sri Lanka`
+          )}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold bg-crimson hover:bg-crimson-dark text-white px-3.5 py-2 rounded-sm transition-colors"
         >
-          {lang === "ta" ? "நிர்வாகம் (Admin)" : lang === "si" ? "පරිපාලන (Admin)" : "Manage in Admin"}
-        </Link>
+          <MapPinLankaIcon className="w-4 h-4 shrink-0" />
+          <span>
+            {lang === "ta"
+              ? "இடத்தைப் பார்க்க (Maps)"
+              : lang === "si"
+              ? "ස්ථානය බලන්න (Maps)"
+              : "Open in Google Maps"}
+          </span>
+        </a>
       </div>
 
       {/* Live Race Header Card */}

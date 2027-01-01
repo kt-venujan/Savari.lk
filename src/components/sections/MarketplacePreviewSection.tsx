@@ -10,6 +10,7 @@ import {
   BullHeadIcon,
   MapPinLankaIcon,
 } from "@/components/icons/TraditionalIcons";
+import { FadeIn } from "@/components/layout/MotionWrapper";
 
 export function MarketplacePreviewSection() {
   const { lang } = useLanguage();
@@ -21,18 +22,18 @@ export function MarketplacePreviewSection() {
       className="pt-12 sm:pt-20 pb-8 sm:pb-12 bg-linen border-t border-border-warm"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="mb-8 sm:mb-12 max-w-2xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-brass/20 border border-brass/50 text-ink text-xs font-bold mb-3">
-            <TradeSealIcon className="w-4 h-4 text-crimson shrink-0" />
+        <FadeIn className="mb-8 sm:mb-12 max-w-2xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-brass/20 border border-brass/50 text-[#b82210] text-xs font-bold mb-3">
+            <TradeSealIcon className="w-4 h-4 text-[#b82210] shrink-0" />
             <span>{t.marketplace.badge}</span>
           </div>
           <h2 className="font-serif text-2xl sm:text-4xl font-bold text-ink leading-tight">
             {t.marketplace.title}
           </h2>
-          <p className="text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
+          <p className="hidden sm:block text-sm sm:text-base text-ink-muted mt-2.5 leading-relaxed">
             {t.marketplace.subtitle}
           </p>
-        </div>
+        </FadeIn>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
           {BULL_MARKET_PREVIEW.map((bull) => (

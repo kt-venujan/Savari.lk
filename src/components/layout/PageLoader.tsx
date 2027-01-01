@@ -14,8 +14,8 @@ export function PageLoader() {
       sessionStorage.setItem("savari_splash_seen", "1");
       setVisible(true);
 
-      const fadeTimer = setTimeout(() => setFading(true), 850);
-      const hideTimer = setTimeout(() => setVisible(false), 1200);
+      const fadeTimer = setTimeout(() => setFading(true), 450);
+      const hideTimer = setTimeout(() => setVisible(false), 700);
       return () => {
         clearTimeout(fadeTimer);
         clearTimeout(hideTimer);

@@ -6,10 +6,10 @@ import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import { TRANSLATIONS } from "@/data/translations";
 import {
-  CartWheelIcon,
   TrackFlagIcon,
   BullHeadIcon,
 } from "@/components/icons/TraditionalIcons";
+import { FadeIn, AnimatedCounter } from "@/components/layout/MotionWrapper";
 
 export function HeroSection() {
   const { lang } = useLanguage();
@@ -29,53 +29,54 @@ export function HeroSection() {
       </div>
 
       <div className="relative w-full max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
-        <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-ink/75 border border-brass/50 text-brass-light text-[11px] sm:text-xs font-semibold tracking-wide mb-5 whitespace-nowrap">
-            <CartWheelIcon className="w-4 h-4 text-brass shrink-0" />
-            <span>{t.hero.badge}</span>
-          </div>
-
+        <FadeIn className="max-w-3xl">
           <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-cream leading-[1.18] mb-4 sm:mb-6 min-h-[76px] sm:min-h-[116px] lg:min-h-[140px]">
             {t.hero.title}
           </h1>
 
-          <p className="text-sm sm:text-lg text-parchment/90 leading-relaxed max-w-2xl mb-7 sm:mb-9 min-h-[48px] sm:min-h-[58px]">
+          <p className="hidden sm:block text-sm sm:text-lg text-parchment/90 leading-relaxed max-w-2xl mb-7 sm:mb-9 min-h-[48px] sm:min-h-[58px]">
             {t.hero.subtitle}
           </p>
 
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:flex sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4">
             <Link
               href="/races"
-              className="inline-flex items-center justify-center gap-2.5 bg-crimson hover:bg-crimson-dark text-cream font-semibold px-6 py-3.5 rounded-sm border border-crimson-dark transition-colors min-h-[48px] sm:min-w-[220px] text-sm sm:text-base whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-1.5 sm:gap-2.5 bg-crimson hover:bg-crimson-dark text-cream font-semibold px-3 py-2.5 sm:px-6 sm:py-3.5 rounded-sm border border-crimson-dark transition-colors min-h-[42px] sm:min-h-[48px] sm:min-w-[220px] text-xs sm:text-base whitespace-nowrap"
             >
-              <TrackFlagIcon className="w-5 h-5 shrink-0" />
+              <TrackFlagIcon className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
               <span>{t.hero.ctaRaces}</span>
             </Link>
             <Link
               href="/exchange"
-              className="inline-flex items-center justify-center gap-2.5 bg-parchment/15 hover:bg-parchment/25 text-cream font-semibold px-6 py-3.5 rounded-sm border border-parchment/35 backdrop-blur-xs transition-colors min-h-[48px] sm:min-w-[220px] text-sm sm:text-base whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-1.5 sm:gap-2.5 bg-parchment/15 hover:bg-parchment/25 text-cream font-semibold px-3 py-2.5 sm:px-6 sm:py-3.5 rounded-sm border border-parchment/35 backdrop-blur-xs transition-colors min-h-[42px] sm:min-h-[48px] sm:min-w-[220px] text-xs sm:text-base whitespace-nowrap"
             >
-              <BullHeadIcon className="w-5 h-5 text-brass-light shrink-0" />
+              <BullHeadIcon className="w-4 h-4 sm:w-5 sm:h-5 text-brass-light shrink-0" />
               <span>{t.hero.ctaExchange}</span>
             </Link>
           </div>
-        </div>
+        </FadeIn>
 
-        <div className="mt-10 sm:mt-16 pt-6 sm:pt-8 border-t border-parchment/20 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+        <FadeIn delay={0.12} className="mt-10 sm:mt-16 pt-6 sm:pt-8 border-t border-parchment/20 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
           <div>
-            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">18+</p>
+            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">
+              <AnimatedCounter to={18} suffix="+" />
+            </p>
             <p className="text-[11px] sm:text-xs text-parchment/80 mt-0.5 leading-snug">
               {t.hero.stats.northern}
             </p>
           </div>
           <div>
-            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">43+</p>
+            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">
+              <AnimatedCounter to={43} suffix="+" />
+            </p>
             <p className="text-[11px] sm:text-xs text-parchment/80 mt-0.5 leading-snug">
               {t.hero.stats.tracks}
             </p>
           </div>
           <div>
-            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">93</p>
+            <p className="font-serif text-2xl sm:text-3xl font-bold text-brass-light">
+              <AnimatedCounter to={93} />
+            </p>
             <p className="text-[11px] sm:text-xs text-parchment/80 mt-0.5 leading-snug">
               {t.hero.stats.clubs}
             </p>
@@ -88,7 +89,7 @@ export function HeroSection() {
               {t.hero.stats.phase2}
             </p>
           </div>
-        </div>
+        </FadeIn>
       </div>
     </section>
   );
